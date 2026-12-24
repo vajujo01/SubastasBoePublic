@@ -1,6 +1,6 @@
 {
-  "ultima_actualizacion": "2026-12-23T11:43:35",
-  "total": 704,
+  "ultima_actualizacion": "2026-12-24T11:40:36",
+  "total": 697,
   "subastas": [
     {
       "id": "SUB-JA-2025-244708",
@@ -81,26 +81,6 @@
       "fecha_inicio": "26-11-2026 18:00:00 CET (ISO: 2026-11-26T18:00:00+01:00)",
       "fecha_fin": "16-12-2026 18:00:00 CET (ISO: 2026-12-16T18:00:00+01:00)",
       "actualizado": "2026-12-18T10:27:42"
-    },
-    {
-      "id": "SUB-JV-2026-269280",
-      "enlace": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JV-2026-269280",
-      "estado": "finalizada",
-      "cod_provincia": "07",
-      "localidad": "ANDRATX",
-      "provincia": "Illes Balears",
-      "cp": "07150",
-      "metros": null,
-      "habitaciones": null,
-      "banos": null,
-      "planta": null,
-      "valor_tasacion": 510835.85,
-      "precio_salida": 510835.85,
-      "tramos_puja": 10216.72,
-      "cargas": 0.0,
-      "fecha_inicio": "26-11-2026 18:00:00 CET (ISO: 2026-11-26T18:00:00+01:00)",
-      "fecha_fin": "16-12-2026 18:00:00 CET (ISO: 2026-12-16T18:00:00+01:00)",
-      "actualizado": "2026-12-16T15:15:28"
     },
     {
       "id": "SUB-JA-2026-267339",
@@ -361,26 +341,6 @@
       "fecha_inicio": "26-11-2026 18:00:00 CET (ISO: 2026-11-26T18:00:00+01:00)",
       "fecha_fin": "16-12-2026 18:00:00 CET (ISO: 2026-12-16T18:00:00+01:00)",
       "actualizado": "2026-12-18T10:27:42"
-    },
-    {
-      "id": "SUB-JA-2026-264228",
-      "enlace": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-264228",
-      "estado": "finalizada",
-      "cod_provincia": "30",
-      "localidad": "Alcantarilla",
-      "provincia": "Murcia",
-      "cp": "30820",
-      "metros": null,
-      "habitaciones": null,
-      "banos": null,
-      "planta": null,
-      "valor_tasacion": null,
-      "precio_salida": null,
-      "tramos_puja": null,
-      "cargas": 0.0,
-      "fecha_inicio": "26-11-2026 18:00:00 CET (ISO: 2026-11-26T18:00:00+01:00)",
-      "fecha_fin": "16-12-2026 18:00:00 CET (ISO: 2026-12-16T18:00:00+01:00)",
-      "actualizado": "2026-12-16T15:15:28"
     },
     {
       "id": "SUB-JA-2026-267802",
@@ -1081,26 +1041,6 @@
       "fecha_inicio": "27-11-2026 18:00:00 CET (ISO: 2026-11-27T18:00:00+01:00)",
       "fecha_fin": "17-12-2026 18:00:00 CET (ISO: 2026-12-17T18:00:00+01:00)",
       "actualizado": "2026-12-18T10:27:42"
-    },
-    {
-      "id": "SUB-JA-2026-268728",
-      "enlace": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-268728",
-      "estado": "finalizada",
-      "cod_provincia": "28",
-      "localidad": "MORALZARZAL",
-      "provincia": "Madrid",
-      "cp": "28411",
-      "metros": null,
-      "habitaciones": null,
-      "banos": null,
-      "planta": null,
-      "valor_tasacion": 391500.0,
-      "precio_salida": 391500.0,
-      "tramos_puja": 7830.0,
-      "cargas": 0.0,
-      "fecha_inicio": "27-11-2026 18:00:00 CET (ISO: 2026-11-27T18:00:00+01:00)",
-      "fecha_fin": "17-12-2026 18:00:00 CET (ISO: 2026-12-17T18:00:00+01:00)",
-      "actualizado": "2026-12-16T15:15:28"
     },
     {
       "id": "SUB-JA-2026-268921",
@@ -2583,26 +2523,6 @@
       "actualizado": "2026-12-22T11:13:17"
     },
     {
-      "id": "SUB-JA-2026-268496",
-      "enlace": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-268496",
-      "estado": "finalizada",
-      "cod_provincia": "18",
-      "localidad": "GOJAR",
-      "provincia": "Granada",
-      "cp": "18150",
-      "metros": null,
-      "habitaciones": null,
-      "banos": null,
-      "planta": null,
-      "valor_tasacion": null,
-      "precio_salida": null,
-      "tramos_puja": null,
-      "cargas": null,
-      "fecha_inicio": "01-12-2026 18:00:00 CET (ISO: 2026-12-01T18:00:00+01:00)",
-      "fecha_fin": "21-12-2026 18:00:00 CET (ISO: 2026-12-21T18:00:00+01:00)",
-      "actualizado": "2026-12-16T15:15:28"
-    },
-    {
       "id": "SUB-JA-2026-268765",
       "enlace": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-268765",
       "estado": "finalizada",
@@ -2700,7 +2620,7 @@
       "cargas": null,
       "fecha_inicio": "01-12-2026 18:00:00 CET (ISO: 2026-12-01T18:00:00+01:00)",
       "fecha_fin": "24-12-2026 14:41:25 CET (ISO: 2026-12-24T14:41:25+01:00)",
-      "actualizado": "2026-12-23T11:30:34"
+      "actualizado": "2026-12-24T11:28:34"
     },
     {
       "id": "SUB-JA-2026-268463",
@@ -4045,7 +3965,7 @@
     {
       "id": "SUB-JA-2026-267701",
       "enlace": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-267701",
-      "estado": "celebrandose",
+      "estado": "finalizada",
       "cod_provincia": "03",
       "localidad": "Torrevieja",
       "provincia": "Alicante/Alacant",
@@ -4060,12 +3980,12 @@
       "cargas": null,
       "fecha_inicio": "03-12-2026 18:00:00 CET (ISO: 2026-12-03T18:00:00+01:00)",
       "fecha_fin": "23-12-2026 18:00:00 CET (ISO: 2026-12-23T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:19:57"
+      "actualizado": "2026-12-24T11:18:18"
     },
     {
       "id": "SUB-JA-2026-269406",
       "enlace": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-269406",
-      "estado": "celebrandose",
+      "estado": "finalizada",
       "cod_provincia": "03",
       "localidad": "ELDA",
       "provincia": "Alicante/Alacant",
@@ -4080,12 +4000,12 @@
       "cargas": 0.0,
       "fecha_inicio": "03-12-2026 18:00:00 CET (ISO: 2026-12-03T18:00:00+01:00)",
       "fecha_fin": "23-12-2026 18:00:00 CET (ISO: 2026-12-23T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:20:00"
+      "actualizado": "2026-12-24T11:18:18"
     },
     {
       "id": "SUB-JA-2026-269482",
       "enlace": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-269482",
-      "estado": "celebrandose",
+      "estado": "finalizada",
       "cod_provincia": "03",
       "localidad": "Orihuela",
       "provincia": "Alicante/Alacant",
@@ -4100,12 +4020,12 @@
       "cargas": null,
       "fecha_inicio": "03-12-2026 18:00:00 CET (ISO: 2026-12-03T18:00:00+01:00)",
       "fecha_fin": "23-12-2026 18:00:00 CET (ISO: 2026-12-23T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:20:04"
+      "actualizado": "2026-12-24T11:18:18"
     },
     {
       "id": "SUB-JA-2026-269518",
       "enlace": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-269518",
-      "estado": "celebrandose",
+      "estado": "finalizada",
       "cod_provincia": "03",
       "localidad": "Benidorm",
       "provincia": "Alicante/Alacant",
@@ -4120,12 +4040,12 @@
       "cargas": 0.0,
       "fecha_inicio": "03-12-2026 18:00:00 CET (ISO: 2026-12-03T18:00:00+01:00)",
       "fecha_fin": "23-12-2026 18:00:00 CET (ISO: 2026-12-23T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:20:06"
+      "actualizado": "2026-12-24T11:18:18"
     },
     {
       "id": "SUB-JA-2026-269321",
       "enlace": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-269321",
-      "estado": "celebrandose",
+      "estado": "finalizada",
       "cod_provincia": "04",
       "localidad": "MOJÁCAR",
       "provincia": "Almería",
@@ -4140,12 +4060,12 @@
       "cargas": null,
       "fecha_inicio": "03-12-2026 18:00:00 CET (ISO: 2026-12-03T18:00:00+01:00)",
       "fecha_fin": "23-12-2026 18:00:00 CET (ISO: 2026-12-23T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:21:41"
+      "actualizado": "2026-12-24T11:18:18"
     },
     {
       "id": "SUB-JA-2026-269632",
       "enlace": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-269632",
-      "estado": "celebrandose",
+      "estado": "finalizada",
       "cod_provincia": "05",
       "localidad": "CASAVIEJA",
       "provincia": "Ávila",
@@ -4160,12 +4080,12 @@
       "cargas": 0.0,
       "fecha_inicio": "03-12-2026 18:00:00 CET (ISO: 2026-12-03T18:00:00+01:00)",
       "fecha_fin": "23-12-2026 18:00:00 CET (ISO: 2026-12-23T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:22:45"
+      "actualizado": "2026-12-24T11:18:18"
     },
     {
       "id": "SUB-JA-2026-268779",
       "enlace": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-268779",
-      "estado": "celebrandose",
+      "estado": "finalizada",
       "cod_provincia": "07",
       "localidad": "Palma",
       "provincia": "Illes Balears",
@@ -4180,7 +4100,7 @@
       "cargas": 0.0,
       "fecha_inicio": "03-12-2026 18:00:00 CET (ISO: 2026-12-03T18:00:00+01:00)",
       "fecha_fin": "23-12-2026 18:00:00 CET (ISO: 2026-12-23T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:23:16"
+      "actualizado": "2026-12-24T11:18:18"
     },
     {
       "id": "SUB-JA-2026-268211",
@@ -4205,7 +4125,7 @@
     {
       "id": "SUB-JA-2026-268820",
       "enlace": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-268820",
-      "estado": "celebrandose",
+      "estado": "finalizada",
       "cod_provincia": "08",
       "localidad": "Cabrera de Mar",
       "provincia": "Barcelona",
@@ -4220,12 +4140,12 @@
       "cargas": 0.0,
       "fecha_inicio": "03-12-2026 18:00:00 CET (ISO: 2026-12-03T18:00:00+01:00)",
       "fecha_fin": "23-12-2026 18:00:00 CET (ISO: 2026-12-23T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:23:50"
+      "actualizado": "2026-12-24T11:18:18"
     },
     {
       "id": "SUB-JA-2026-268909",
       "enlace": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-268909",
-      "estado": "celebrandose",
+      "estado": "finalizada",
       "cod_provincia": "08",
       "localidad": "Terrassa",
       "provincia": "Barcelona",
@@ -4240,7 +4160,7 @@
       "cargas": null,
       "fecha_inicio": "03-12-2026 18:00:00 CET (ISO: 2026-12-03T18:00:00+01:00)",
       "fecha_fin": "23-12-2026 18:00:00 CET (ISO: 2026-12-23T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:23:53"
+      "actualizado": "2026-12-24T11:18:18"
     },
     {
       "id": "SUB-JA-2026-269597",
@@ -4265,7 +4185,7 @@
     {
       "id": "SUB-JA-2024-226025",
       "enlace": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2024-226025",
-      "estado": "celebrandose",
+      "estado": "finalizada",
       "cod_provincia": "11",
       "localidad": "ALCALA DE LOS GAZZULES",
       "provincia": "Cádiz",
@@ -4280,12 +4200,12 @@
       "cargas": null,
       "fecha_inicio": "03-12-2026 18:00:00 CET (ISO: 2026-12-03T18:00:00+01:00)",
       "fecha_fin": "23-12-2026 18:00:00 CET (ISO: 2026-12-23T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:27:27"
+      "actualizado": "2026-12-24T11:18:18"
     },
     {
       "id": "SUB-JA-2026-267442",
       "enlace": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-267442",
-      "estado": "celebrandose",
+      "estado": "finalizada",
       "cod_provincia": "11",
       "localidad": "EL GASTOR",
       "provincia": "Cádiz",
@@ -4300,12 +4220,12 @@
       "cargas": null,
       "fecha_inicio": "03-12-2026 18:00:00 CET (ISO: 2026-12-03T18:00:00+01:00)",
       "fecha_fin": "23-12-2026 18:00:00 CET (ISO: 2026-12-23T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:27:30"
+      "actualizado": "2026-12-24T11:18:18"
     },
     {
       "id": "SUB-JA-2026-267690",
       "enlace": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-267690",
-      "estado": "celebrandose",
+      "estado": "finalizada",
       "cod_provincia": "12",
       "localidad": "Alcala de Xivert",
       "provincia": "Castellón/Castelló",
@@ -4320,12 +4240,12 @@
       "cargas": null,
       "fecha_inicio": "03-12-2026 18:00:00 CET (ISO: 2026-12-03T18:00:00+01:00)",
       "fecha_fin": "23-12-2026 18:00:00 CET (ISO: 2026-12-23T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:28:07"
+      "actualizado": "2026-12-24T11:18:18"
     },
     {
       "id": "SUB-JA-2023-224025",
       "enlace": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2023-224025",
-      "estado": "celebrandose",
+      "estado": "finalizada",
       "cod_provincia": "14",
       "localidad": "PRIEGO DE CORDOBA",
       "provincia": "Córdoba",
@@ -4340,12 +4260,12 @@
       "cargas": null,
       "fecha_inicio": "03-12-2026 18:00:00 CET (ISO: 2026-12-03T18:00:00+01:00)",
       "fecha_fin": "23-12-2026 18:00:00 CET (ISO: 2026-12-23T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:28:59"
+      "actualizado": "2026-12-24T11:18:18"
     },
     {
       "id": "SUB-JA-2026-268865",
       "enlace": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-268865",
-      "estado": "celebrandose",
+      "estado": "finalizada",
       "cod_provincia": "18",
       "localidad": "MOCLIN",
       "provincia": "Granada",
@@ -4360,12 +4280,12 @@
       "cargas": null,
       "fecha_inicio": "03-12-2026 18:00:00 CET (ISO: 2026-12-03T18:00:00+01:00)",
       "fecha_fin": "23-12-2026 18:00:00 CET (ISO: 2026-12-23T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:30:06"
+      "actualizado": "2026-12-24T11:18:18"
     },
     {
       "id": "SUB-JA-2023-216375",
       "enlace": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2023-216375",
-      "estado": "celebrandose",
+      "estado": "finalizada",
       "cod_provincia": "25",
       "localidad": "Roselló",
       "provincia": "Lleida",
@@ -4380,12 +4300,12 @@
       "cargas": 0.0,
       "fecha_inicio": "03-12-2026 18:00:00 CET (ISO: 2026-12-03T18:00:00+01:00)",
       "fecha_fin": "23-12-2026 18:00:00 CET (ISO: 2026-12-23T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:31:51"
+      "actualizado": "2026-12-24T11:18:18"
     },
     {
       "id": "SUB-JA-2022-205138",
       "enlace": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2022-205138",
-      "estado": "celebrandose",
+      "estado": "finalizada",
       "cod_provincia": "28",
       "localidad": "MADRID",
       "provincia": "Madrid",
@@ -4400,12 +4320,12 @@
       "cargas": null,
       "fecha_inicio": "03-12-2026 18:00:00 CET (ISO: 2026-12-03T18:00:00+01:00)",
       "fecha_fin": "23-12-2026 18:00:00 CET (ISO: 2026-12-23T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:32:35"
+      "actualizado": "2026-12-24T11:18:18"
     },
     {
       "id": "SUB-JA-2026-266519",
       "enlace": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-266519",
-      "estado": "celebrandose",
+      "estado": "finalizada",
       "cod_provincia": "28",
       "localidad": "ARGANDA DEL REY",
       "provincia": "Madrid",
@@ -4420,7 +4340,7 @@
       "cargas": null,
       "fecha_inicio": "03-12-2026 18:00:00 CET (ISO: 2026-12-03T18:00:00+01:00)",
       "fecha_fin": "23-12-2026 18:00:00 CET (ISO: 2026-12-23T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:32:38"
+      "actualizado": "2026-12-24T11:18:18"
     },
     {
       "id": "SUB-JA-2026-268134",
@@ -4445,7 +4365,7 @@
     {
       "id": "SUB-JA-2026-268240",
       "enlace": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-268240",
-      "estado": "celebrandose",
+      "estado": "finalizada",
       "cod_provincia": "28",
       "localidad": "MADRID",
       "provincia": "Madrid",
@@ -4460,12 +4380,12 @@
       "cargas": null,
       "fecha_inicio": "03-12-2026 18:00:00 CET (ISO: 2026-12-03T18:00:00+01:00)",
       "fecha_fin": "23-12-2026 18:00:00 CET (ISO: 2026-12-23T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:32:41"
+      "actualizado": "2026-12-24T11:18:18"
     },
     {
       "id": "SUB-JA-2026-269567",
       "enlace": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-269567",
-      "estado": "celebrandose",
+      "estado": "finalizada",
       "cod_provincia": "28",
       "localidad": "MADRID",
       "provincia": "Madrid",
@@ -4480,7 +4400,7 @@
       "cargas": null,
       "fecha_inicio": "03-12-2026 18:00:00 CET (ISO: 2026-12-03T18:00:00+01:00)",
       "fecha_fin": "23-12-2026 18:00:00 CET (ISO: 2026-12-23T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:32:44"
+      "actualizado": "2026-12-24T11:18:18"
     },
     {
       "id": "SUB-RC-2026-28010001S2601",
@@ -4505,7 +4425,7 @@
     {
       "id": "SUB-JA-2026-268712",
       "enlace": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-268712",
-      "estado": "celebrandose",
+      "estado": "finalizada",
       "cod_provincia": "29",
       "localidad": "Mijas",
       "provincia": "Málaga",
@@ -4520,32 +4440,12 @@
       "cargas": null,
       "fecha_inicio": "03-12-2026 18:00:00 CET (ISO: 2026-12-03T18:00:00+01:00)",
       "fecha_fin": "23-12-2026 18:00:00 CET (ISO: 2026-12-23T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:34:13"
-    },
-    {
-      "id": "SUB-JA-2026-269673",
-      "enlace": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-269673",
-      "estado": "finalizada",
-      "cod_provincia": "29",
-      "localidad": "BENAHAVIS",
-      "provincia": "Málaga",
-      "cp": "29679",
-      "metros": null,
-      "habitaciones": null,
-      "banos": null,
-      "planta": null,
-      "valor_tasacion": 0.0,
-      "precio_salida": 1355354.0,
-      "tramos_puja": 27107.08,
-      "cargas": null,
-      "fecha_inicio": "03-12-2026 18:00:00 CET (ISO: 2026-12-03T18:00:00+01:00)",
-      "fecha_fin": "23-12-2026 18:00:00 CET (ISO: 2026-12-23T18:00:00+01:00)",
-      "actualizado": "2026-12-16T15:15:28"
+      "actualizado": "2026-12-24T11:18:18"
     },
     {
       "id": "SUB-JA-2026-268610",
       "enlace": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-268610",
-      "estado": "celebrandose",
+      "estado": "finalizada",
       "cod_provincia": "30",
       "localidad": "Cartagena",
       "provincia": "Murcia",
@@ -4560,12 +4460,12 @@
       "cargas": 0.0,
       "fecha_inicio": "03-12-2026 18:00:00 CET (ISO: 2026-12-03T18:00:00+01:00)",
       "fecha_fin": "23-12-2026 18:00:00 CET (ISO: 2026-12-23T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:35:27"
+      "actualizado": "2026-12-24T11:18:18"
     },
     {
       "id": "SUB-JA-2026-268773",
       "enlace": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-268773",
-      "estado": "celebrandose",
+      "estado": "finalizada",
       "cod_provincia": "33",
       "localidad": "AVILES",
       "provincia": "Asturias",
@@ -4580,12 +4480,12 @@
       "cargas": null,
       "fecha_inicio": "03-12-2026 18:00:00 CET (ISO: 2026-12-03T18:00:00+01:00)",
       "fecha_fin": "23-12-2026 18:00:00 CET (ISO: 2026-12-23T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:36:46"
+      "actualizado": "2026-12-24T11:18:18"
     },
     {
       "id": "SUB-JA-2026-264796",
       "enlace": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-264796",
-      "estado": "celebrandose",
+      "estado": "finalizada",
       "cod_provincia": "35",
       "localidad": "Arinaga",
       "provincia": "Las Palmas",
@@ -4600,12 +4500,12 @@
       "cargas": null,
       "fecha_inicio": "03-12-2026 18:00:00 CET (ISO: 2026-12-03T18:00:00+01:00)",
       "fecha_fin": "23-12-2026 18:00:00 CET (ISO: 2026-12-23T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:37:11"
+      "actualizado": "2026-12-24T11:18:18"
     },
     {
       "id": "SUB-JA-2026-268381",
       "enlace": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-268381",
-      "estado": "celebrandose",
+      "estado": "finalizada",
       "cod_provincia": "35",
       "localidad": "Santa Lucia",
       "provincia": "Las Palmas",
@@ -4620,12 +4520,12 @@
       "cargas": null,
       "fecha_inicio": "03-12-2026 18:00:00 CET (ISO: 2026-12-03T18:00:00+01:00)",
       "fecha_fin": "23-12-2026 18:00:00 CET (ISO: 2026-12-23T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:37:14"
+      "actualizado": "2026-12-24T11:18:18"
     },
     {
       "id": "SUB-JC-2026-269446",
       "enlace": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JC-2026-269446",
-      "estado": "celebrandose",
+      "estado": "finalizada",
       "cod_provincia": "36",
       "localidad": "A ESTRADA",
       "provincia": "Pontevedra",
@@ -4640,12 +4540,12 @@
       "cargas": 66000.0,
       "fecha_inicio": "03-12-2026 18:00:00 CET (ISO: 2026-12-03T18:00:00+01:00)",
       "fecha_fin": "23-12-2026 18:00:00 CET (ISO: 2026-12-23T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:37:39"
+      "actualizado": "2026-12-24T11:18:18"
     },
     {
       "id": "SUB-JA-2026-268620",
       "enlace": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-268620",
-      "estado": "celebrandose",
+      "estado": "finalizada",
       "cod_provincia": "37",
       "localidad": "castellanos de moriscos",
       "provincia": "Salamanca",
@@ -4660,12 +4560,12 @@
       "cargas": null,
       "fecha_inicio": "03-12-2026 18:00:00 CET (ISO: 2026-12-03T18:00:00+01:00)",
       "fecha_fin": "23-12-2026 18:00:00 CET (ISO: 2026-12-23T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:37:51"
+      "actualizado": "2026-12-24T11:18:18"
     },
     {
       "id": "SUB-JV-2026-269593",
       "enlace": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JV-2026-269593",
-      "estado": "celebrandose",
+      "estado": "finalizada",
       "cod_provincia": "38",
       "localidad": "SANTA CRUZ DE TENERIFE",
       "provincia": "Santa Cruz de Tenerife",
@@ -4680,12 +4580,12 @@
       "cargas": 0.0,
       "fecha_inicio": "03-12-2026 18:00:00 CET (ISO: 2026-12-03T18:00:00+01:00)",
       "fecha_fin": "23-12-2026 18:00:00 CET (ISO: 2026-12-23T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:38:00"
+      "actualizado": "2026-12-24T11:18:18"
     },
     {
       "id": "SUB-JA-2026-268274",
       "enlace": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-268274",
-      "estado": "celebrandose",
+      "estado": "finalizada",
       "cod_provincia": "41",
       "localidad": "SEVILLA",
       "provincia": "Sevilla",
@@ -4700,12 +4600,12 @@
       "cargas": 0.0,
       "fecha_inicio": "03-12-2026 18:00:00 CET (ISO: 2026-12-03T18:00:00+01:00)",
       "fecha_fin": "23-12-2026 18:00:00 CET (ISO: 2026-12-23T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:38:37"
+      "actualizado": "2026-12-24T11:18:18"
     },
     {
       "id": "SUB-JA-2026-268531",
       "enlace": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-268531",
-      "estado": "celebrandose",
+      "estado": "finalizada",
       "cod_provincia": "41",
       "localidad": "SEVILLA",
       "provincia": "Sevilla",
@@ -4720,12 +4620,12 @@
       "cargas": 0.0,
       "fecha_inicio": "03-12-2026 18:00:00 CET (ISO: 2026-12-03T18:00:00+01:00)",
       "fecha_fin": "23-12-2026 18:00:00 CET (ISO: 2026-12-23T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:38:41"
+      "actualizado": "2026-12-24T11:18:18"
     },
     {
       "id": "SUB-JA-2026-268565",
       "enlace": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-268565",
-      "estado": "celebrandose",
+      "estado": "finalizada",
       "cod_provincia": "41",
       "localidad": "PILAS",
       "provincia": "Sevilla",
@@ -4740,32 +4640,12 @@
       "cargas": null,
       "fecha_inicio": "03-12-2026 18:00:00 CET (ISO: 2026-12-03T18:00:00+01:00)",
       "fecha_fin": "23-12-2026 18:00:00 CET (ISO: 2026-12-23T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:38:44"
-    },
-    {
-      "id": "SUB-JC-2026-269656",
-      "enlace": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JC-2026-269656",
-      "estado": "finalizada",
-      "cod_provincia": "45",
-      "localidad": "BARGAS",
-      "provincia": "Toledo",
-      "cp": "45593",
-      "metros": null,
-      "habitaciones": null,
-      "banos": null,
-      "planta": null,
-      "valor_tasacion": 0.0,
-      "precio_salida": 192223.0,
-      "tramos_puja": 3844.46,
-      "cargas": null,
-      "fecha_inicio": "03-12-2026 18:00:00 CET (ISO: 2026-12-03T18:00:00+01:00)",
-      "fecha_fin": "23-12-2026 18:00:00 CET (ISO: 2026-12-23T18:00:00+01:00)",
-      "actualizado": "2026-12-16T15:15:28"
+      "actualizado": "2026-12-24T11:18:18"
     },
     {
       "id": "SUB-JA-2026-268816",
       "enlace": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-268816",
-      "estado": "celebrandose",
+      "estado": "finalizada",
       "cod_provincia": "46",
       "localidad": "VALENCIA",
       "provincia": "Valencia/València",
@@ -4780,12 +4660,12 @@
       "cargas": 0.0,
       "fecha_inicio": "03-12-2026 18:00:00 CET (ISO: 2026-12-03T18:00:00+01:00)",
       "fecha_fin": "23-12-2026 18:00:00 CET (ISO: 2026-12-23T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:40:55"
+      "actualizado": "2026-12-24T11:18:18"
     },
     {
       "id": "SUB-JC-2026-268445",
       "enlace": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JC-2026-268445",
-      "estado": "celebrandose",
+      "estado": "finalizada",
       "cod_provincia": "49",
       "localidad": "BENAVENTE",
       "provincia": "Zamora",
@@ -4800,12 +4680,12 @@
       "cargas": 0.0,
       "fecha_inicio": "03-12-2026 18:00:00 CET (ISO: 2026-12-03T18:00:00+01:00)",
       "fecha_fin": "23-12-2026 18:00:00 CET (ISO: 2026-12-23T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:43:04"
+      "actualizado": "2026-12-24T11:18:18"
     },
     {
       "id": "SUB-JA-2026-269150",
       "enlace": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-269150",
-      "estado": "celebrandose",
+      "estado": "finalizada",
       "cod_provincia": "50",
       "localidad": "Zaragoza",
       "provincia": "Zaragoza",
@@ -4820,7 +4700,7 @@
       "cargas": 0.0,
       "fecha_inicio": "03-12-2026 18:00:00 CET (ISO: 2026-12-03T18:00:00+01:00)",
       "fecha_fin": "23-12-2026 18:00:00 CET (ISO: 2026-12-23T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:43:16"
+      "actualizado": "2026-12-24T11:18:18"
     },
     {
       "id": "SUB-JA-2026-269433",
@@ -4840,7 +4720,7 @@
       "cargas": null,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:19:39"
+      "actualizado": "2026-12-24T11:18:28"
     },
     {
       "id": "SUB-JA-2026-260006",
@@ -4860,7 +4740,7 @@
       "cargas": null,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:20:16"
+      "actualizado": "2026-12-24T11:18:53"
     },
     {
       "id": "SUB-JA-2026-269158",
@@ -4880,7 +4760,7 @@
       "cargas": null,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:20:19"
+      "actualizado": "2026-12-24T11:18:56"
     },
     {
       "id": "SUB-JA-2026-269422",
@@ -4940,7 +4820,7 @@
       "cargas": null,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:24:05"
+      "actualizado": "2026-12-24T11:22:25"
     },
     {
       "id": "SUB-JA-2026-269355",
@@ -4960,7 +4840,7 @@
       "cargas": null,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:24:17"
+      "actualizado": "2026-12-24T11:22:37"
     },
     {
       "id": "SUB-JA-2026-269741",
@@ -4980,7 +4860,7 @@
       "cargas": null,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:24:33"
+      "actualizado": "2026-12-24T11:22:52"
     },
     {
       "id": "SUB-JA-2026-259820",
@@ -5000,7 +4880,7 @@
       "cargas": null,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:27:34"
+      "actualizado": "2026-12-24T11:25:43"
     },
     {
       "id": "SUB-JA-2026-265184",
@@ -5020,7 +4900,7 @@
       "cargas": null,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:29:05"
+      "actualizado": "2026-12-24T11:27:08"
     },
     {
       "id": "SUB-JA-2026-267453",
@@ -5040,7 +4920,7 @@
       "cargas": 0.0,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:29:38"
+      "actualizado": "2026-12-24T11:27:42"
     },
     {
       "id": "SUB-JA-2026-269750",
@@ -5060,7 +4940,7 @@
       "cargas": null,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:29:45"
+      "actualizado": "2026-12-24T11:27:48"
     },
     {
       "id": "SUB-JA-2026-267426",
@@ -5100,7 +4980,7 @@
       "cargas": null,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:31:04"
+      "actualizado": "2026-12-24T11:29:05"
     },
     {
       "id": "SUB-JA-2026-267898",
@@ -5120,7 +5000,7 @@
       "cargas": 0.0,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:31:39"
+      "actualizado": "2026-12-24T11:29:29"
     },
     {
       "id": "SUB-JA-2026-268092",
@@ -5140,7 +5020,7 @@
       "cargas": 0.0,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:31:36"
+      "actualizado": "2026-12-24T11:29:26"
     },
     {
       "id": "SUB-JA-2026-269622",
@@ -5180,7 +5060,7 @@
       "cargas": 0.0,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:32:10"
+      "actualizado": "2026-12-24T11:29:57"
     },
     {
       "id": "SUB-JA-2026-263949",
@@ -5200,7 +5080,7 @@
       "cargas": 0.0,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:32:26"
+      "actualizado": "2026-12-24T11:30:13"
     },
     {
       "id": "SUB-JA-2026-269546",
@@ -5220,7 +5100,7 @@
       "cargas": 0.0,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:32:29"
+      "actualizado": "2026-12-24T11:30:16"
     },
     {
       "id": "SUB-JA-2026-269533",
@@ -5240,7 +5120,7 @@
       "cargas": null,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:33:05"
+      "actualizado": "2026-12-24T11:30:40"
     },
     {
       "id": "SUB-JA-2026-269646",
@@ -5260,7 +5140,7 @@
       "cargas": 0.0,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:33:08"
+      "actualizado": "2026-12-24T11:30:43"
     },
     {
       "id": "SUB-JA-2026-262756",
@@ -5320,7 +5200,7 @@
       "cargas": 0.0,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:37:42"
+      "actualizado": "2026-12-24T11:35:05"
     },
     {
       "id": "SUB-JV-2026-269562",
@@ -5340,7 +5220,7 @@
       "cargas": 0.0,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:38:16"
+      "actualizado": "2026-12-24T11:35:33"
     },
     {
       "id": "SUB-JA-2026-268890",
@@ -5360,7 +5240,7 @@
       "cargas": null,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:38:59"
+      "actualizado": "2026-12-24T11:36:07"
     },
     {
       "id": "SUB-JA-2026-262139",
@@ -5380,7 +5260,7 @@
       "cargas": null,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:39:45"
+      "actualizado": "2026-12-24T11:36:52"
     },
     {
       "id": "SUB-JA-2026-269705",
@@ -5400,7 +5280,7 @@
       "cargas": null,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:39:57"
+      "actualizado": "2026-12-24T11:37:04"
     },
     {
       "id": "SUB-JA-2026-268601",
@@ -5420,7 +5300,7 @@
       "cargas": null,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:41:04"
+      "actualizado": "2026-12-24T11:38:11"
     },
     {
       "id": "SUB-JA-2026-269732",
@@ -5440,7 +5320,7 @@
       "cargas": null,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:41:11"
+      "actualizado": "2026-12-24T11:38:17"
     },
     {
       "id": "SUB-JA-2026-269175",
@@ -5460,7 +5340,7 @@
       "cargas": null,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:20:22"
+      "actualizado": "2026-12-24T11:18:59"
     },
     {
       "id": "SUB-JA-2026-269713",
@@ -5480,7 +5360,7 @@
       "cargas": null,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:20:25"
+      "actualizado": "2026-12-24T11:19:02"
     },
     {
       "id": "SUB-JA-2026-269765",
@@ -5500,7 +5380,7 @@
       "cargas": null,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:20:58"
+      "actualizado": "2026-12-24T11:19:35"
     },
     {
       "id": "SUB-JA-2026-269826",
@@ -5520,7 +5400,7 @@
       "cargas": null,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:20:28"
+      "actualizado": "2026-12-24T11:19:05"
     },
     {
       "id": "SUB-JV-2026-269240",
@@ -5540,7 +5420,7 @@
       "cargas": 0.0,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:20:31"
+      "actualizado": "2026-12-24T11:19:08"
     },
     {
       "id": "SUB-RC-2026-0380100101039",
@@ -5560,7 +5440,7 @@
       "cargas": 265.83,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:20:34"
+      "actualizado": "2026-12-24T11:19:11"
     },
     {
       "id": "SUB-RC-2026-0380100101040",
@@ -5580,7 +5460,7 @@
       "cargas": 424.39,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:20:37"
+      "actualizado": "2026-12-24T11:19:14"
     },
     {
       "id": "SUB-AT-2026-26R2886001718",
@@ -5600,7 +5480,7 @@
       "cargas": 0.0,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:21:44"
+      "actualizado": "2026-12-24T11:20:18"
     },
     {
       "id": "SUB-AT-2026-26R2886001731",
@@ -5620,7 +5500,7 @@
       "cargas": 0.0,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:21:47"
+      "actualizado": "2026-12-24T11:20:21"
     },
     {
       "id": "SUB-AT-2026-26R2886001733",
@@ -5640,7 +5520,7 @@
       "cargas": 0.0,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:21:51"
+      "actualizado": "2026-12-24T11:20:24"
     },
     {
       "id": "SUB-AT-2026-26R2886001734",
@@ -5660,7 +5540,7 @@
       "cargas": 0.0,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:21:54"
+      "actualizado": "2026-12-24T11:20:27"
     },
     {
       "id": "SUB-AT-2026-26R2886001735",
@@ -5680,7 +5560,7 @@
       "cargas": 0.0,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:21:57"
+      "actualizado": "2026-12-24T11:20:30"
     },
     {
       "id": "SUB-AT-2026-26R2886001757",
@@ -5700,7 +5580,7 @@
       "cargas": 0.0,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:22:00"
+      "actualizado": "2026-12-24T11:20:33"
     },
     {
       "id": "SUB-AT-2026-26R2886001758",
@@ -5720,7 +5600,7 @@
       "cargas": 0.0,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:22:03"
+      "actualizado": "2026-12-24T11:20:36"
     },
     {
       "id": "SUB-AT-2026-26R2886001759",
@@ -5740,7 +5620,7 @@
       "cargas": 0.0,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:22:06"
+      "actualizado": "2026-12-24T11:20:39"
     },
     {
       "id": "SUB-JA-2026-269572",
@@ -5760,7 +5640,7 @@
       "cargas": null,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:22:09"
+      "actualizado": "2026-12-24T11:20:42"
     },
     {
       "id": "SUB-AT-2026-26R2886001495",
@@ -5780,7 +5660,7 @@
       "cargas": 0.0,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:22:48"
+      "actualizado": "2026-12-24T11:21:19"
     },
     {
       "id": "SUB-JA-2026-266338",
@@ -5820,7 +5700,7 @@
       "cargas": 0.0,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:22:58"
+      "actualizado": "2026-12-24T11:21:28"
     },
     {
       "id": "SUB-JA-2026-269785",
@@ -5840,7 +5720,7 @@
       "cargas": 0.0,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:23:19"
+      "actualizado": "2026-12-24T11:21:46"
     },
     {
       "id": "SUB-JA-2026-269823",
@@ -5880,7 +5760,7 @@
       "cargas": null,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:23:59"
+      "actualizado": "2026-12-24T11:22:19"
     },
     {
       "id": "SUB-JA-2026-260321",
@@ -5900,7 +5780,7 @@
       "cargas": null,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:24:02"
+      "actualizado": "2026-12-24T11:22:22"
     },
     {
       "id": "SUB-JA-2026-264937",
@@ -5920,7 +5800,7 @@
       "cargas": null,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:24:08"
+      "actualizado": "2026-12-24T11:22:28"
     },
     {
       "id": "SUB-JA-2026-267294",
@@ -5940,7 +5820,7 @@
       "cargas": null,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:24:11"
+      "actualizado": "2026-12-24T11:22:31"
     },
     {
       "id": "SUB-JA-2026-269209",
@@ -5960,7 +5840,7 @@
       "cargas": 0.0,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:24:14"
+      "actualizado": "2026-12-24T11:22:34"
     },
     {
       "id": "SUB-JA-2026-269653",
@@ -5980,7 +5860,7 @@
       "cargas": 0.0,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:24:21"
+      "actualizado": "2026-12-24T11:22:40"
     },
     {
       "id": "SUB-JA-2026-269658",
@@ -6000,7 +5880,7 @@
       "cargas": null,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:24:23"
+      "actualizado": "2026-12-24T11:22:43"
     },
     {
       "id": "SUB-JA-2026-269659",
@@ -6020,7 +5900,7 @@
       "cargas": null,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:24:27"
+      "actualizado": "2026-12-24T11:22:46"
     },
     {
       "id": "SUB-JA-2026-269694",
@@ -6040,7 +5920,7 @@
       "cargas": null,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:24:30"
+      "actualizado": "2026-12-24T11:22:49"
     },
     {
       "id": "SUB-JA-2026-269766",
@@ -6060,7 +5940,7 @@
       "cargas": null,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:24:36"
+      "actualizado": "2026-12-24T11:22:55"
     },
     {
       "id": "SUB-JA-2026-269767",
@@ -6080,7 +5960,7 @@
       "cargas": null,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:24:39"
+      "actualizado": "2026-12-24T11:22:58"
     },
     {
       "id": "SUB-RC-2026-0803800120165",
@@ -6100,7 +5980,7 @@
       "cargas": 1.0,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:24:42"
+      "actualizado": "2026-12-24T11:23:02"
     },
     {
       "id": "SUB-JA-2026-265628",
@@ -6120,7 +6000,7 @@
       "cargas": null,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:27:37"
+      "actualizado": "2026-12-24T11:25:46"
     },
     {
       "id": "SUB-JA-2026-268713",
@@ -6140,7 +6020,7 @@
       "cargas": null,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:27:40"
+      "actualizado": "2026-12-24T11:25:49"
     },
     {
       "id": "SUB-JA-2026-269128",
@@ -6160,7 +6040,7 @@
       "cargas": null,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:27:43"
+      "actualizado": "2026-12-24T11:25:52"
     },
     {
       "id": "SUB-AT-2026-26R2886001676",
@@ -6180,7 +6060,7 @@
       "cargas": 0.0,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:28:10"
+      "actualizado": "2026-12-24T11:26:16"
     },
     {
       "id": "SUB-AT-2026-26R4686001411",
@@ -6200,7 +6080,7 @@
       "cargas": 446.95,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:28:13"
+      "actualizado": "2026-12-24T11:26:20"
     },
     {
       "id": "SUB-AT-2026-26R4686001412",
@@ -6220,7 +6100,7 @@
       "cargas": 446.95,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:28:16"
+      "actualizado": "2026-12-24T11:26:23"
     },
     {
       "id": "SUB-JA-2026-269461",
@@ -6240,7 +6120,7 @@
       "cargas": 0.0,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:28:20"
+      "actualizado": "2026-12-24T11:26:26"
     },
     {
       "id": "SUB-JA-2026-269704",
@@ -6260,7 +6140,7 @@
       "cargas": 0.0,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:28:47"
+      "actualizado": "2026-12-24T11:26:53"
     },
     {
       "id": "SUB-JA-2026-261238",
@@ -6280,7 +6160,7 @@
       "cargas": null,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:29:02"
+      "actualizado": "2026-12-24T11:27:05"
     },
     {
       "id": "SUB-JA-2026-268707",
@@ -6300,7 +6180,7 @@
       "cargas": null,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:29:08"
+      "actualizado": "2026-12-24T11:27:11"
     },
     {
       "id": "SUB-JA-2026-269187",
@@ -6320,7 +6200,7 @@
       "cargas": null,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:29:11"
+      "actualizado": "2026-12-24T11:27:14"
     },
     {
       "id": "SUB-JV-2026-263326",
@@ -6340,7 +6220,7 @@
       "cargas": 0.0,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:29:29"
+      "actualizado": "2026-12-24T11:27:33"
     },
     {
       "id": "SUB-JA-2026-269623",
@@ -6360,7 +6240,7 @@
       "cargas": null,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:29:42"
+      "actualizado": "2026-12-24T11:27:45"
     },
     {
       "id": "SUB-JA-2026-269793",
@@ -6380,7 +6260,7 @@
       "cargas": 0.0,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:29:48"
+      "actualizado": "2026-12-24T11:27:51"
     },
     {
       "id": "SUB-JA-2026-265973",
@@ -6400,7 +6280,7 @@
       "cargas": null,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:30:09"
+      "actualizado": "2026-12-24T11:28:10"
     },
     {
       "id": "SUB-JA-2026-267991",
@@ -6420,7 +6300,7 @@
       "cargas": null,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:30:12"
+      "actualizado": "2026-12-24T11:28:13"
     },
     {
       "id": "SUB-JA-2026-257973",
@@ -6440,7 +6320,7 @@
       "cargas": 0.0,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:30:37"
+      "actualizado": "2026-12-24T11:28:38"
     },
     {
       "id": "SUB-JA-2026-268960",
@@ -6480,7 +6360,7 @@
       "cargas": null,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:31:01"
+      "actualizado": "2026-12-24T11:29:02"
     },
     {
       "id": "SUB-RC-2026-2500700126539",
@@ -6500,7 +6380,7 @@
       "cargas": null,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:31:54"
+      "actualizado": "2026-12-24T11:29:42"
     },
     {
       "id": "SUB-RC-2026-2500700126954",
@@ -6520,7 +6400,7 @@
       "cargas": null,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:31:57"
+      "actualizado": "2026-12-24T11:29:45"
     },
     {
       "id": "SUB-JA-2026-269549",
@@ -6580,7 +6460,7 @@
       "cargas": 0.0,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:32:50"
+      "actualizado": "2026-12-24T11:30:25"
     },
     {
       "id": "SUB-AT-2026-26R2886001727",
@@ -6600,7 +6480,7 @@
       "cargas": 86198.58,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:32:53"
+      "actualizado": "2026-12-24T11:30:28"
     },
     {
       "id": "SUB-JA-2026-267892",
@@ -6620,7 +6500,7 @@
       "cargas": 0.0,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:32:56"
+      "actualizado": "2026-12-24T11:30:31"
     },
     {
       "id": "SUB-JA-2026-269311",
@@ -6640,7 +6520,7 @@
       "cargas": null,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:32:59"
+      "actualizado": "2026-12-24T11:30:34"
     },
     {
       "id": "SUB-JA-2026-269505",
@@ -6660,7 +6540,7 @@
       "cargas": null,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:33:02"
+      "actualizado": "2026-12-24T11:30:37"
     },
     {
       "id": "SUB-JA-2025-251103",
@@ -6680,7 +6560,7 @@
       "cargas": 0.0,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:34:16"
+      "actualizado": "2026-12-24T11:31:58"
     },
     {
       "id": "SUB-JA-2026-266778",
@@ -6700,7 +6580,7 @@
       "cargas": 0.0,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:34:19"
+      "actualizado": "2026-12-24T11:32:01"
     },
     {
       "id": "SUB-JA-2026-266849",
@@ -6720,7 +6600,7 @@
       "cargas": null,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:34:22"
+      "actualizado": "2026-12-24T11:32:04"
     },
     {
       "id": "SUB-JA-2026-269553",
@@ -6740,7 +6620,7 @@
       "cargas": null,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:34:25"
+      "actualizado": "2026-12-24T11:32:07"
     },
     {
       "id": "SUB-JA-2026-269737",
@@ -6760,7 +6640,7 @@
       "cargas": null,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:34:29"
+      "actualizado": "2026-12-24T11:32:10"
     },
     {
       "id": "SUB-JA-2026-269825",
@@ -6800,7 +6680,7 @@
       "cargas": null,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:34:32"
+      "actualizado": "2026-12-24T11:32:13"
     },
     {
       "id": "SUB-JA-2026-261149",
@@ -6820,7 +6700,7 @@
       "cargas": 0.0,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:35:51"
+      "actualizado": "2026-12-24T11:33:27"
     },
     {
       "id": "SUB-JA-2026-268655",
@@ -6840,7 +6720,7 @@
       "cargas": 0.0,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:35:30"
+      "actualizado": "2026-12-24T11:33:08"
     },
     {
       "id": "SUB-JA-2026-268798",
@@ -6860,7 +6740,7 @@
       "cargas": 0.0,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:35:35"
+      "actualizado": "2026-12-24T11:33:12"
     },
     {
       "id": "SUB-JA-2026-268936",
@@ -6880,27 +6760,7 @@
       "cargas": 0.0,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:36:27"
-    },
-    {
-      "id": "SUB-JA-2026-265719",
-      "enlace": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-265719",
-      "estado": "finalizada",
-      "cod_provincia": "35",
-      "localidad": "Las Palmas de Gran Canaria",
-      "provincia": "Las Palmas",
-      "cp": "35019",
-      "metros": null,
-      "habitaciones": null,
-      "banos": null,
-      "planta": null,
-      "valor_tasacion": null,
-      "precio_salida": null,
-      "tramos_puja": null,
-      "cargas": 0.0,
-      "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
-      "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-16T15:15:28"
+      "actualizado": "2026-12-24T11:34:05"
     },
     {
       "id": "SUB-JA-2026-268484",
@@ -6920,7 +6780,7 @@
       "cargas": null,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:37:17"
+      "actualizado": "2026-12-24T11:34:44"
     },
     {
       "id": "SUB-JA-2024-236650",
@@ -6940,7 +6800,7 @@
       "cargas": 0.0,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:37:54"
+      "actualizado": "2026-12-24T11:35:14"
     },
     {
       "id": "SUB-JA-2026-269191",
@@ -6960,7 +6820,7 @@
       "cargas": null,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:38:03"
+      "actualizado": "2026-12-24T11:35:21"
     },
     {
       "id": "SUB-JA-2025-241832",
@@ -6980,7 +6840,7 @@
       "cargas": 0.0,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:38:47"
+      "actualizado": "2026-12-24T11:35:55"
     },
     {
       "id": "SUB-JA-2025-244894",
@@ -7020,7 +6880,7 @@
       "cargas": null,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:39:48"
+      "actualizado": "2026-12-24T11:36:55"
     },
     {
       "id": "SUB-JA-2026-269229",
@@ -7040,7 +6900,7 @@
       "cargas": null,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:39:51"
+      "actualizado": "2026-12-24T11:36:58"
     },
     {
       "id": "SUB-JA-2026-269594",
@@ -7060,7 +6920,7 @@
       "cargas": null,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:39:54"
+      "actualizado": "2026-12-24T11:37:01"
     },
     {
       "id": "SUB-JV-2026-269784",
@@ -7100,7 +6960,7 @@
       "cargas": 0.0,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:40:58"
+      "actualizado": "2026-12-24T11:38:05"
     },
     {
       "id": "SUB-AT-2026-26R4686001422",
@@ -7120,7 +6980,7 @@
       "cargas": 0.0,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:41:01"
+      "actualizado": "2026-12-24T11:38:08"
     },
     {
       "id": "SUB-JA-2026-269039",
@@ -7140,7 +7000,7 @@
       "cargas": null,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:41:08"
+      "actualizado": "2026-12-24T11:38:14"
     },
     {
       "id": "SUB-JA-2026-269327",
@@ -7160,7 +7020,7 @@
       "cargas": null,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:41:53"
+      "actualizado": "2026-12-24T11:39:00"
     },
     {
       "id": "SUB-JV-2026-269811",
@@ -7180,7 +7040,7 @@
       "cargas": 4513.0,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:41:14"
+      "actualizado": "2026-12-24T11:38:20"
     },
     {
       "id": "SUB-RC-2026-4690000146937",
@@ -7200,7 +7060,7 @@
       "cargas": 0.0,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:41:17"
+      "actualizado": "2026-12-24T11:38:23"
     },
     {
       "id": "SUB-AT-2026-26R2886001666",
@@ -7220,7 +7080,7 @@
       "cargas": 9666.88,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:43:07"
+      "actualizado": "2026-12-24T11:40:11"
     },
     {
       "id": "SUB-AT-2026-26R2886001678",
@@ -7240,7 +7100,7 @@
       "cargas": 0.0,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:43:10"
+      "actualizado": "2026-12-24T11:40:14"
     },
     {
       "id": "SUB-JA-2026-262554",
@@ -7280,7 +7140,7 @@
       "cargas": null,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:43:19"
+      "actualizado": "2026-12-24T11:40:20"
     },
     {
       "id": "SUB-JA-2026-269247",
@@ -7300,7 +7160,7 @@
       "cargas": null,
       "fecha_inicio": "08-12-2026 18:00:00 CET (ISO: 2026-12-08T18:00:00+01:00)",
       "fecha_fin": "28-12-2026 18:00:00 CET (ISO: 2026-12-28T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:43:22"
+      "actualizado": "2026-12-24T11:40:23"
     },
     {
       "id": "SUB-JA-2026-269595",
@@ -7320,7 +7180,7 @@
       "cargas": null,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:43:25"
+      "actualizado": "2026-12-24T11:40:26"
     },
     {
       "id": "SUB-JA-2026-265924",
@@ -7360,7 +7220,7 @@
       "cargas": null,
       "fecha_inicio": "17-11-2026 18:00:00 CET (ISO: 2026-11-17T18:00:00+01:00)",
       "fecha_fin": "27-12-2026 17:35:37 CET (ISO: 2026-12-27T17:35:37+01:00)",
-      "actualizado": "2026-12-23T11:23:56"
+      "actualizado": "2026-12-24T11:22:16"
     },
     {
       "id": "SUB-JA-2026-268759",
@@ -7380,7 +7240,7 @@
       "cargas": null,
       "fecha_inicio": "20-11-2026 18:00:00 CET (ISO: 2026-11-20T18:00:00+01:00)",
       "fecha_fin": "26-12-2026 22:46:21 CET (ISO: 2026-12-26T22:46:21+01:00)",
-      "actualizado": "2026-12-23T11:20:13"
+      "actualizado": "2026-12-24T11:18:50"
     },
     {
       "id": "SUB-AT-2026-26R2886001494",
@@ -7400,7 +7260,7 @@
       "cargas": 0.0,
       "fecha_inicio": "29-09-2026 18:00:00 CET (ISO: 2026-09-29T18:00:00+02:00)",
       "fecha_fin": "25-12-2026 14:40:08 CET (ISO: 2026-12-25T14:40:08+01:00)",
-      "actualizado": "2026-12-23T11:38:25"
+      "actualizado": "2026-12-24T11:35:43"
     },
     {
       "id": "SUB-JA-2026-263041",
@@ -7420,7 +7280,7 @@
       "cargas": null,
       "fecha_inicio": "15-12-2026 18:00:00 CET (ISO: 2026-12-15T18:00:00+01:00)",
       "fecha_fin": "04-01-2027 18:00:00 CET (ISO: 2027-01-04T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:19:33"
+      "actualizado": "2026-12-24T11:18:22"
     },
     {
       "id": "SUB-JA-2026-269354",
@@ -7440,7 +7300,7 @@
       "cargas": null,
       "fecha_inicio": "15-12-2026 18:00:00 CET (ISO: 2026-12-15T18:00:00+01:00)",
       "fecha_fin": "04-01-2027 18:00:00 CET (ISO: 2027-01-04T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:19:42"
+      "actualizado": "2026-12-24T11:18:32"
     },
     {
       "id": "SUB-JA-2026-269645",
@@ -7460,7 +7320,7 @@
       "cargas": null,
       "fecha_inicio": "15-12-2026 18:00:00 CET (ISO: 2026-12-15T18:00:00+01:00)",
       "fecha_fin": "04-01-2027 18:00:00 CET (ISO: 2027-01-04T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:19:45"
+      "actualizado": "2026-12-24T11:18:35"
     },
     {
       "id": "SUB-JA-2026-262250",
@@ -7480,7 +7340,7 @@
       "cargas": null,
       "fecha_inicio": "15-12-2026 18:00:00 CET (ISO: 2026-12-15T18:00:00+01:00)",
       "fecha_fin": "04-01-2027 18:00:00 CET (ISO: 2027-01-04T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:20:40"
+      "actualizado": "2026-12-24T11:19:17"
     },
     {
       "id": "SUB-JA-2026-268784",
@@ -7500,7 +7360,7 @@
       "cargas": null,
       "fecha_inicio": "15-12-2026 18:00:00 CET (ISO: 2026-12-15T18:00:00+01:00)",
       "fecha_fin": "04-01-2027 18:00:00 CET (ISO: 2027-01-04T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:20:43"
+      "actualizado": "2026-12-24T11:19:20"
     },
     {
       "id": "SUB-JA-2026-269688",
@@ -7520,7 +7380,7 @@
       "cargas": null,
       "fecha_inicio": "15-12-2026 18:00:00 CET (ISO: 2026-12-15T18:00:00+01:00)",
       "fecha_fin": "04-01-2027 18:00:00 CET (ISO: 2027-01-04T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:20:46"
+      "actualizado": "2026-12-24T11:19:23"
     },
     {
       "id": "SUB-JA-2026-269958",
@@ -7540,7 +7400,7 @@
       "cargas": null,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:21:01"
+      "actualizado": "2026-12-24T11:19:38"
     },
     {
       "id": "SUB-JA-2026-269992",
@@ -7560,7 +7420,7 @@
       "cargas": null,
       "fecha_inicio": "15-12-2026 18:00:00 CET (ISO: 2026-12-15T18:00:00+01:00)",
       "fecha_fin": "04-01-2027 18:00:00 CET (ISO: 2027-01-04T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:20:49"
+      "actualizado": "2026-12-24T11:19:26"
     },
     {
       "id": "SUB-JA-2026-268548",
@@ -7580,7 +7440,7 @@
       "cargas": null,
       "fecha_inicio": "15-12-2026 18:00:00 CET (ISO: 2026-12-15T18:00:00+01:00)",
       "fecha_fin": "04-01-2027 18:00:00 CET (ISO: 2027-01-04T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:22:12"
+      "actualizado": "2026-12-24T11:20:45"
     },
     {
       "id": "SUB-JA-2026-269537",
@@ -7600,7 +7460,7 @@
       "cargas": null,
       "fecha_inicio": "15-12-2026 18:00:00 CET (ISO: 2026-12-15T18:00:00+01:00)",
       "fecha_fin": "04-01-2027 18:00:00 CET (ISO: 2027-01-04T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:22:15"
+      "actualizado": "2026-12-24T11:20:48"
     },
     {
       "id": "SUB-JA-2026-269820",
@@ -7620,7 +7480,7 @@
       "cargas": null,
       "fecha_inicio": "15-12-2026 18:00:00 CET (ISO: 2026-12-15T18:00:00+01:00)",
       "fecha_fin": "04-01-2027 18:00:00 CET (ISO: 2027-01-04T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:22:18"
+      "actualizado": "2026-12-24T11:20:51"
     },
     {
       "id": "SUB-JA-2026-269821",
@@ -7640,7 +7500,7 @@
       "cargas": null,
       "fecha_inicio": "15-12-2026 18:00:00 CET (ISO: 2026-12-15T18:00:00+01:00)",
       "fecha_fin": "04-01-2027 18:00:00 CET (ISO: 2027-01-04T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:22:21"
+      "actualizado": "2026-12-24T11:20:54"
     },
     {
       "id": "SUB-JA-2026-269964",
@@ -7660,7 +7520,7 @@
       "cargas": null,
       "fecha_inicio": "15-12-2026 18:00:00 CET (ISO: 2026-12-15T18:00:00+01:00)",
       "fecha_fin": "04-01-2027 18:00:00 CET (ISO: 2027-01-04T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:22:24"
+      "actualizado": "2026-12-24T11:20:58"
     },
     {
       "id": "SUB-JA-2026-267115",
@@ -7680,7 +7540,7 @@
       "cargas": null,
       "fecha_inicio": "15-12-2026 18:00:00 CET (ISO: 2026-12-15T18:00:00+01:00)",
       "fecha_fin": "04-01-2027 18:00:00 CET (ISO: 2027-01-04T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:23:01"
+      "actualizado": "2026-12-24T11:21:31"
     },
     {
       "id": "SUB-JA-2026-269641",
@@ -7700,12 +7560,12 @@
       "cargas": null,
       "fecha_inicio": "15-12-2026 18:00:00 CET (ISO: 2026-12-15T18:00:00+01:00)",
       "fecha_fin": "04-01-2027 18:00:00 CET (ISO: 2027-01-04T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:24:45"
+      "actualizado": "2026-12-24T11:23:05"
     },
     {
       "id": "SUB-JA-2026-268047",
       "enlace": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-268047",
-      "estado": "celebrandose",
+      "estado": "finalizada",
       "cod_provincia": "09",
       "localidad": "VILLASANA DE MENA",
       "provincia": "Burgos",
@@ -7720,7 +7580,7 @@
       "cargas": null,
       "fecha_inicio": "15-12-2026 18:00:00 CET (ISO: 2026-12-15T18:00:00+01:00)",
       "fecha_fin": "04-01-2027 18:00:00 CET (ISO: 2027-01-04T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:27:18"
+      "actualizado": "2026-12-24T11:18:18"
     },
     {
       "id": "SUB-JA-2026-267956",
@@ -7740,7 +7600,7 @@
       "cargas": null,
       "fecha_inicio": "15-12-2026 18:00:00 CET (ISO: 2026-12-15T18:00:00+01:00)",
       "fecha_fin": "04-01-2027 18:00:00 CET (ISO: 2027-01-04T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:27:46"
+      "actualizado": "2026-12-24T11:25:55"
     },
     {
       "id": "SUB-JA-2026-269644",
@@ -7760,7 +7620,7 @@
       "cargas": null,
       "fecha_inicio": "15-12-2026 18:00:00 CET (ISO: 2026-12-15T18:00:00+01:00)",
       "fecha_fin": "04-01-2027 18:00:00 CET (ISO: 2027-01-04T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:27:49"
+      "actualizado": "2026-12-24T11:25:58"
     },
     {
       "id": "SUB-NH-2026-1656080",
@@ -7780,7 +7640,7 @@
       "cargas": null,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:28:29"
+      "actualizado": "2026-12-24T11:26:35"
     },
     {
       "id": "SUB-NH-2026-1676077",
@@ -7800,7 +7660,7 @@
       "cargas": null,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:28:32"
+      "actualizado": "2026-12-24T11:26:38"
     },
     {
       "id": "SUB-JA-2026-269675",
@@ -7820,7 +7680,7 @@
       "cargas": null,
       "fecha_inicio": "15-12-2026 18:00:00 CET (ISO: 2026-12-15T18:00:00+01:00)",
       "fecha_fin": "04-01-2027 18:00:00 CET (ISO: 2027-01-04T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:28:50"
+      "actualizado": "2026-12-24T11:26:56"
     },
     {
       "id": "SUB-JA-2026-269869",
@@ -7840,7 +7700,7 @@
       "cargas": null,
       "fecha_inicio": "15-12-2026 18:00:00 CET (ISO: 2026-12-15T18:00:00+01:00)",
       "fecha_fin": "04-01-2027 18:00:00 CET (ISO: 2027-01-04T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:28:53"
+      "actualizado": "2026-12-24T11:26:59"
     },
     {
       "id": "SUB-JA-2026-269514",
@@ -7860,7 +7720,7 @@
       "cargas": null,
       "fecha_inicio": "15-12-2026 18:00:00 CET (ISO: 2026-12-15T18:00:00+01:00)",
       "fecha_fin": "04-01-2027 18:00:00 CET (ISO: 2027-01-04T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:29:14"
+      "actualizado": "2026-12-24T11:27:17"
     },
     {
       "id": "SUB-JA-2025-247966",
@@ -7880,7 +7740,7 @@
       "cargas": null,
       "fecha_inicio": "15-12-2026 18:00:00 CET (ISO: 2026-12-15T18:00:00+01:00)",
       "fecha_fin": "04-01-2027 18:00:00 CET (ISO: 2027-01-04T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:29:23"
+      "actualizado": "2026-12-24T11:27:26"
     },
     {
       "id": "SUB-JA-2026-268599",
@@ -7900,7 +7760,7 @@
       "cargas": 0.0,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:29:26"
+      "actualizado": "2026-12-24T11:27:30"
     },
     {
       "id": "SUB-JA-2026-266821",
@@ -7960,7 +7820,7 @@
       "cargas": null,
       "fecha_inicio": "15-12-2026 18:00:00 CET (ISO: 2026-12-15T18:00:00+01:00)",
       "fecha_fin": "04-01-2027 18:00:00 CET (ISO: 2027-01-04T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:29:51"
+      "actualizado": "2026-12-24T11:27:54"
     },
     {
       "id": "SUB-JV-2026-267679",
@@ -7980,7 +7840,7 @@
       "cargas": 16.0,
       "fecha_inicio": "15-12-2026 18:00:00 CET (ISO: 2026-12-15T18:00:00+01:00)",
       "fecha_fin": "04-01-2027 18:00:00 CET (ISO: 2027-01-04T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:30:40"
+      "actualizado": "2026-12-24T11:28:41"
     },
     {
       "id": "SUB-JA-2026-270011",
@@ -8000,7 +7860,7 @@
       "cargas": 0.0,
       "fecha_inicio": "15-12-2026 18:00:00 CET (ISO: 2026-12-15T18:00:00+01:00)",
       "fecha_fin": "04-01-2027 18:00:00 CET (ISO: 2027-01-04T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:30:55"
+      "actualizado": "2026-12-24T11:28:56"
     },
     {
       "id": "SUB-JA-2026-268977",
@@ -8020,7 +7880,7 @@
       "cargas": 0.0,
       "fecha_inicio": "15-12-2026 18:00:00 CET (ISO: 2026-12-15T18:00:00+01:00)",
       "fecha_fin": "04-01-2027 18:00:00 CET (ISO: 2027-01-04T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:31:07"
+      "actualizado": "2026-12-24T11:29:08"
     },
     {
       "id": "SUB-JA-2024-229380",
@@ -8040,7 +7900,7 @@
       "cargas": null,
       "fecha_inicio": "15-12-2026 18:00:00 CET (ISO: 2026-12-15T18:00:00+01:00)",
       "fecha_fin": "04-01-2027 18:00:00 CET (ISO: 2027-01-04T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:32:01"
+      "actualizado": "2026-12-24T11:29:48"
     },
     {
       "id": "SUB-JA-2026-269951",
@@ -8060,7 +7920,7 @@
       "cargas": 0.0,
       "fecha_inicio": "15-12-2026 18:00:00 CET (ISO: 2026-12-15T18:00:00+01:00)",
       "fecha_fin": "04-01-2027 18:00:00 CET (ISO: 2027-01-04T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:32:13"
+      "actualizado": "2026-12-24T11:30:00"
     },
     {
       "id": "SUB-JV-2026-268595",
@@ -8080,7 +7940,7 @@
       "cargas": null,
       "fecha_inicio": "15-12-2026 18:00:00 CET (ISO: 2026-12-15T18:00:00+01:00)",
       "fecha_fin": "04-01-2027 18:00:00 CET (ISO: 2027-01-04T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:32:16"
+      "actualizado": "2026-12-24T11:30:03"
     },
     {
       "id": "SUB-JV-2026-270058",
@@ -8100,7 +7960,7 @@
       "cargas": null,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:32:19"
+      "actualizado": "2026-12-24T11:30:06"
     },
     {
       "id": "SUB-JA-2026-269548",
@@ -8120,7 +7980,7 @@
       "cargas": 0.0,
       "fecha_inicio": "15-12-2026 18:00:00 CET (ISO: 2026-12-15T18:00:00+01:00)",
       "fecha_fin": "04-01-2027 18:00:00 CET (ISO: 2027-01-04T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:32:32"
+      "actualizado": "2026-12-24T11:30:19"
     },
     {
       "id": "SUB-JA-2025-235391",
@@ -8140,7 +8000,7 @@
       "cargas": 0.0,
       "fecha_inicio": "15-12-2026 18:00:00 CET (ISO: 2026-12-15T18:00:00+01:00)",
       "fecha_fin": "04-01-2027 18:00:00 CET (ISO: 2027-01-04T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:33:11"
+      "actualizado": "2026-12-24T11:30:46"
     },
     {
       "id": "SUB-JA-2026-268614",
@@ -8180,7 +8040,7 @@
       "cargas": 0.0,
       "fecha_inicio": "15-12-2026 18:00:00 CET (ISO: 2026-12-15T18:00:00+01:00)",
       "fecha_fin": "04-01-2027 18:00:00 CET (ISO: 2027-01-04T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:33:14"
+      "actualizado": "2026-12-24T11:30:49"
     },
     {
       "id": "SUB-JA-2026-269756",
@@ -8200,7 +8060,7 @@
       "cargas": null,
       "fecha_inicio": "15-12-2026 18:00:00 CET (ISO: 2026-12-15T18:00:00+01:00)",
       "fecha_fin": "04-01-2027 18:00:00 CET (ISO: 2027-01-04T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:33:17"
+      "actualizado": "2026-12-24T11:30:52"
     },
     {
       "id": "SUB-JA-2026-269805",
@@ -8220,7 +8080,7 @@
       "cargas": null,
       "fecha_inicio": "15-12-2026 18:00:00 CET (ISO: 2026-12-15T18:00:00+01:00)",
       "fecha_fin": "04-01-2027 18:00:00 CET (ISO: 2027-01-04T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:33:20"
+      "actualizado": "2026-12-24T11:30:55"
     },
     {
       "id": "SUB-JA-2026-269888",
@@ -8240,7 +8100,7 @@
       "cargas": null,
       "fecha_inicio": "15-12-2026 18:00:00 CET (ISO: 2026-12-15T18:00:00+01:00)",
       "fecha_fin": "04-01-2027 18:00:00 CET (ISO: 2027-01-04T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:33:23"
+      "actualizado": "2026-12-24T11:30:59"
     },
     {
       "id": "SUB-JA-2026-269892",
@@ -8260,7 +8120,7 @@
       "cargas": null,
       "fecha_inicio": "15-12-2026 18:00:00 CET (ISO: 2026-12-15T18:00:00+01:00)",
       "fecha_fin": "04-01-2027 18:00:00 CET (ISO: 2027-01-04T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:33:27"
+      "actualizado": "2026-12-24T11:31:02"
     },
     {
       "id": "SUB-JA-2026-269990",
@@ -8280,7 +8140,7 @@
       "cargas": null,
       "fecha_inicio": "15-12-2026 18:00:00 CET (ISO: 2026-12-15T18:00:00+01:00)",
       "fecha_fin": "04-01-2027 18:00:00 CET (ISO: 2027-01-04T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:33:30"
+      "actualizado": "2026-12-24T11:31:05"
     },
     {
       "id": "SUB-JA-2026-270066",
@@ -8300,7 +8160,7 @@
       "cargas": 0.0,
       "fecha_inicio": "15-12-2026 18:00:00 CET (ISO: 2026-12-15T18:00:00+01:00)",
       "fecha_fin": "04-01-2027 18:00:00 CET (ISO: 2027-01-04T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:33:33"
+      "actualizado": "2026-12-24T11:31:18"
     },
     {
       "id": "SUB-JA-2026-261060",
@@ -8320,7 +8180,7 @@
       "cargas": 0.0,
       "fecha_inicio": "15-12-2026 18:00:00 CET (ISO: 2026-12-15T18:00:00+01:00)",
       "fecha_fin": "04-01-2027 18:00:00 CET (ISO: 2027-01-04T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:34:35"
+      "actualizado": "2026-12-24T11:32:16"
     },
     {
       "id": "SUB-JA-2026-266428",
@@ -8340,7 +8200,7 @@
       "cargas": 0.0,
       "fecha_inicio": "15-12-2026 18:00:00 CET (ISO: 2026-12-15T18:00:00+01:00)",
       "fecha_fin": "04-01-2027 18:00:00 CET (ISO: 2027-01-04T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:34:38"
+      "actualizado": "2026-12-24T11:32:19"
     },
     {
       "id": "SUB-JA-2026-268044",
@@ -8360,7 +8220,7 @@
       "cargas": 0.0,
       "fecha_inicio": "15-12-2026 18:00:00 CET (ISO: 2026-12-15T18:00:00+01:00)",
       "fecha_fin": "04-01-2027 18:00:00 CET (ISO: 2027-01-04T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:34:41"
+      "actualizado": "2026-12-24T11:32:22"
     },
     {
       "id": "SUB-JA-2026-269052",
@@ -8380,7 +8240,7 @@
       "cargas": 0.0,
       "fecha_inicio": "15-12-2026 18:00:00 CET (ISO: 2026-12-15T18:00:00+01:00)",
       "fecha_fin": "04-01-2027 18:00:00 CET (ISO: 2027-01-04T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:34:44"
+      "actualizado": "2026-12-24T11:32:25"
     },
     {
       "id": "SUB-JA-2026-269668",
@@ -8400,7 +8260,7 @@
       "cargas": null,
       "fecha_inicio": "15-12-2026 18:00:00 CET (ISO: 2026-12-15T18:00:00+01:00)",
       "fecha_fin": "04-01-2027 18:00:00 CET (ISO: 2027-01-04T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:34:47"
+      "actualizado": "2026-12-24T11:32:28"
     },
     {
       "id": "SUB-JA-2026-269818",
@@ -8420,7 +8280,7 @@
       "cargas": 0.0,
       "fecha_inicio": "15-12-2026 18:00:00 CET (ISO: 2026-12-15T18:00:00+01:00)",
       "fecha_fin": "04-01-2027 18:00:00 CET (ISO: 2027-01-04T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:34:50"
+      "actualizado": "2026-12-24T11:32:31"
     },
     {
       "id": "SUB-JA-2026-269965",
@@ -8440,7 +8300,7 @@
       "cargas": 0.0,
       "fecha_inicio": "15-12-2026 18:00:00 CET (ISO: 2026-12-15T18:00:00+01:00)",
       "fecha_fin": "04-01-2027 18:00:00 CET (ISO: 2027-01-04T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:34:53"
+      "actualizado": "2026-12-24T11:32:34"
     },
     {
       "id": "SUB-JA-2026-267079",
@@ -8460,7 +8320,7 @@
       "cargas": 0.0,
       "fecha_inicio": "15-12-2026 18:00:00 CET (ISO: 2026-12-15T18:00:00+01:00)",
       "fecha_fin": "04-01-2027 18:00:00 CET (ISO: 2027-01-04T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:35:38"
+      "actualizado": "2026-12-24T11:33:15"
     },
     {
       "id": "SUB-JA-2026-268657",
@@ -8480,7 +8340,7 @@
       "cargas": 0.0,
       "fecha_inicio": "15-12-2026 18:00:00 CET (ISO: 2026-12-15T18:00:00+01:00)",
       "fecha_fin": "04-01-2027 18:00:00 CET (ISO: 2027-01-04T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:35:41"
+      "actualizado": "2026-12-24T11:33:18"
     },
     {
       "id": "SUB-JA-2026-269474",
@@ -8500,7 +8360,7 @@
       "cargas": 0.0,
       "fecha_inicio": "15-12-2026 18:00:00 CET (ISO: 2026-12-15T18:00:00+01:00)",
       "fecha_fin": "04-01-2027 18:00:00 CET (ISO: 2027-01-04T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:35:44"
+      "actualizado": "2026-12-24T11:33:21"
     },
     {
       "id": "SUB-JA-2026-270054",
@@ -8520,7 +8380,7 @@
       "cargas": 0.0,
       "fecha_inicio": "15-12-2026 18:00:00 CET (ISO: 2026-12-15T18:00:00+01:00)",
       "fecha_fin": "04-01-2027 18:00:00 CET (ISO: 2027-01-04T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:35:48"
+      "actualizado": "2026-12-24T11:33:24"
     },
     {
       "id": "SUB-RC-2026-3100200104311",
@@ -8540,7 +8400,7 @@
       "cargas": 0.0,
       "fecha_inicio": "15-12-2026 18:00:00 CET (ISO: 2026-12-15T18:00:00+01:00)",
       "fecha_fin": "04-01-2027 18:00:00 CET (ISO: 2027-01-04T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:36:31"
+      "actualizado": "2026-12-24T11:34:08"
     },
     {
       "id": "SUB-JA-2026-267280",
@@ -8560,7 +8420,7 @@
       "cargas": null,
       "fecha_inicio": "15-12-2026 18:00:00 CET (ISO: 2026-12-15T18:00:00+01:00)",
       "fecha_fin": "04-01-2027 18:00:00 CET (ISO: 2027-01-04T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:36:49"
+      "actualizado": "2026-12-24T11:34:23"
     },
     {
       "id": "SUB-JA-2026-267974",
@@ -8580,7 +8440,7 @@
       "cargas": null,
       "fecha_inicio": "15-12-2026 18:00:00 CET (ISO: 2026-12-15T18:00:00+01:00)",
       "fecha_fin": "04-01-2027 18:00:00 CET (ISO: 2027-01-04T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:37:20"
+      "actualizado": "2026-12-24T11:34:47"
     },
     {
       "id": "SUB-JA-2026-269448",
@@ -8600,7 +8460,7 @@
       "cargas": null,
       "fecha_inicio": "15-12-2026 18:00:00 CET (ISO: 2026-12-15T18:00:00+01:00)",
       "fecha_fin": "04-01-2027 18:00:00 CET (ISO: 2027-01-04T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:38:06"
+      "actualizado": "2026-12-24T11:35:24"
     },
     {
       "id": "SUB-JA-2026-267467",
@@ -8620,7 +8480,7 @@
       "cargas": null,
       "fecha_inicio": "15-12-2026 18:00:00 CET (ISO: 2026-12-15T18:00:00+01:00)",
       "fecha_fin": "04-01-2027 18:00:00 CET (ISO: 2027-01-04T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:40:00"
+      "actualizado": "2026-12-24T11:37:10"
     },
     {
       "id": "SUB-JA-2026-268914",
@@ -8640,7 +8500,7 @@
       "cargas": null,
       "fecha_inicio": "15-12-2026 18:00:00 CET (ISO: 2026-12-15T18:00:00+01:00)",
       "fecha_fin": "04-01-2027 18:00:00 CET (ISO: 2027-01-04T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:40:03"
+      "actualizado": "2026-12-24T11:37:13"
     },
     {
       "id": "SUB-JA-2026-269263",
@@ -8660,7 +8520,7 @@
       "cargas": 0.0,
       "fecha_inicio": "15-12-2026 18:00:00 CET (ISO: 2026-12-15T18:00:00+01:00)",
       "fecha_fin": "04-01-2027 18:00:00 CET (ISO: 2027-01-04T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:41:20"
+      "actualizado": "2026-12-24T11:38:26"
     },
     {
       "id": "SUB-JA-2026-269386",
@@ -8680,7 +8540,7 @@
       "cargas": 0.0,
       "fecha_inicio": "15-12-2026 18:00:00 CET (ISO: 2026-12-15T18:00:00+01:00)",
       "fecha_fin": "04-01-2027 18:00:00 CET (ISO: 2027-01-04T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:41:23"
+      "actualizado": "2026-12-24T11:38:29"
     },
     {
       "id": "SUB-JA-2026-269451",
@@ -8700,7 +8560,7 @@
       "cargas": null,
       "fecha_inicio": "15-12-2026 18:00:00 CET (ISO: 2026-12-15T18:00:00+01:00)",
       "fecha_fin": "04-01-2027 18:00:00 CET (ISO: 2027-01-04T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:41:26"
+      "actualizado": "2026-12-24T11:38:32"
     },
     {
       "id": "SUB-JA-2026-269749",
@@ -8720,7 +8580,7 @@
       "cargas": null,
       "fecha_inicio": "15-12-2026 18:00:00 CET (ISO: 2026-12-15T18:00:00+01:00)",
       "fecha_fin": "04-01-2027 18:00:00 CET (ISO: 2027-01-04T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:41:29"
+      "actualizado": "2026-12-24T11:38:36"
     },
     {
       "id": "SUB-JA-2026-269853",
@@ -8740,7 +8600,7 @@
       "cargas": null,
       "fecha_inicio": "15-12-2026 18:00:00 CET (ISO: 2026-12-15T18:00:00+01:00)",
       "fecha_fin": "04-01-2027 18:00:00 CET (ISO: 2027-01-04T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:41:32"
+      "actualizado": "2026-12-24T11:38:39"
     },
     {
       "id": "SUB-JA-2026-269924",
@@ -8760,7 +8620,7 @@
       "cargas": 0.0,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:41:56"
+      "actualizado": "2026-12-24T11:39:03"
     },
     {
       "id": "SUB-JV-2026-270093",
@@ -8780,7 +8640,7 @@
       "cargas": 0.0,
       "fecha_inicio": "15-12-2026 18:00:00 CET (ISO: 2026-12-15T18:00:00+01:00)",
       "fecha_fin": "04-01-2027 18:00:00 CET (ISO: 2027-01-04T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:41:35"
+      "actualizado": "2026-12-24T11:38:42"
     },
     {
       "id": "SUB-JA-2026-269994",
@@ -8800,7 +8660,7 @@
       "cargas": null,
       "fecha_inicio": "15-12-2026 18:00:00 CET (ISO: 2026-12-15T18:00:00+01:00)",
       "fecha_fin": "04-01-2027 18:00:00 CET (ISO: 2027-01-04T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:42:55"
+      "actualizado": "2026-12-24T11:40:01"
     },
     {
       "id": "SUB-JA-2026-268910",
@@ -8820,7 +8680,7 @@
       "cargas": 0.0,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:19:48"
+      "actualizado": "2026-12-24T11:18:38"
     },
     {
       "id": "SUB-AT-2026-26R4686001131",
@@ -8840,7 +8700,7 @@
       "cargas": 5589.22,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:20:52"
+      "actualizado": "2026-12-24T11:19:29"
     },
     {
       "id": "SUB-JA-2026-269496",
@@ -8860,7 +8720,7 @@
       "cargas": null,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:20:55"
+      "actualizado": "2026-12-24T11:19:32"
     },
     {
       "id": "SUB-JA-2026-269995",
@@ -8880,7 +8740,7 @@
       "cargas": null,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:21:05"
+      "actualizado": "2026-12-24T11:19:41"
     },
     {
       "id": "SUB-JA-2026-270022",
@@ -8900,7 +8760,7 @@
       "cargas": null,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:21:08"
+      "actualizado": "2026-12-24T11:19:44"
     },
     {
       "id": "SUB-JA-2026-270174",
@@ -8940,7 +8800,7 @@
       "cargas": null,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:22:27"
+      "actualizado": "2026-12-24T11:21:01"
     },
     {
       "id": "SUB-JA-2026-269940",
@@ -8960,7 +8820,7 @@
       "cargas": null,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:22:30"
+      "actualizado": "2026-12-24T11:21:04"
     },
     {
       "id": "SUB-JA-2026-266497",
@@ -9000,7 +8860,7 @@
       "cargas": 0.0,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:23:25"
+      "actualizado": "2026-12-24T11:21:52"
     },
     {
       "id": "SUB-JA-2026-270175",
@@ -9020,7 +8880,7 @@
       "cargas": 0.0,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:23:28"
+      "actualizado": "2026-12-24T11:21:55"
     },
     {
       "id": "SUB-JA-2026-262470",
@@ -9040,7 +8900,7 @@
       "cargas": 0.0,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:24:54"
+      "actualizado": "2026-12-24T11:23:14"
     },
     {
       "id": "SUB-JA-2026-263474",
@@ -9060,7 +8920,7 @@
       "cargas": null,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:24:57"
+      "actualizado": "2026-12-24T11:23:17"
     },
     {
       "id": "SUB-JA-2026-264612",
@@ -9080,27 +8940,7 @@
       "cargas": 0.0,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:25:00"
-    },
-    {
-      "id": "SUB-JA-2026-269203",
-      "enlace": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-269203",
-      "estado": "finalizada",
-      "cod_provincia": "08",
-      "localidad": "Vilanova i la Geltrú",
-      "provincia": "Barcelona",
-      "cp": "08800",
-      "metros": null,
-      "habitaciones": null,
-      "banos": null,
-      "planta": null,
-      "valor_tasacion": 0.0,
-      "precio_salida": 390472.71,
-      "tramos_puja": 7809.45,
-      "cargas": null,
-      "fecha_inicio": "",
-      "fecha_fin": "",
-      "actualizado": "2026-12-16T15:15:28"
+      "actualizado": "2026-12-24T11:23:20"
     },
     {
       "id": "SUB-JA-2026-269867",
@@ -9120,7 +8960,7 @@
       "cargas": null,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:25:28"
+      "actualizado": "2026-12-24T11:23:47"
     },
     {
       "id": "SUB-JA-2026-269952",
@@ -9140,7 +8980,7 @@
       "cargas": null,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:25:31"
+      "actualizado": "2026-12-24T11:23:50"
     },
     {
       "id": "SUB-JA-2026-269631",
@@ -9160,7 +9000,7 @@
       "cargas": null,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:27:52"
+      "actualizado": "2026-12-24T11:26:01"
     },
     {
       "id": "SUB-AT-2026-25R4686001564",
@@ -9180,7 +9020,7 @@
       "cargas": 0.0,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:28:23"
+      "actualizado": "2026-12-24T11:26:29"
     },
     {
       "id": "SUB-AT-2026-26R4686001374",
@@ -9200,7 +9040,7 @@
       "cargas": 0.0,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:28:25"
+      "actualizado": "2026-12-24T11:26:32"
     },
     {
       "id": "SUB-NH-2026-1676078",
@@ -9240,7 +9080,7 @@
       "cargas": 8471.04,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:30:00"
+      "actualizado": "2026-12-24T11:28:04"
     },
     {
       "id": "SUB-JA-2024-237631",
@@ -9260,7 +9100,7 @@
       "cargas": null,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:30:15"
+      "actualizado": "2026-12-24T11:28:16"
     },
     {
       "id": "SUB-JA-2026-269335",
@@ -9280,7 +9120,7 @@
       "cargas": 0.0,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:31:21"
+      "actualizado": "2026-12-24T11:29:11"
     },
     {
       "id": "SUB-JA-2026-269465",
@@ -9300,7 +9140,7 @@
       "cargas": 0.0,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:31:24"
+      "actualizado": "2026-12-24T11:29:14"
     },
     {
       "id": "SUB-JA-2026-269868",
@@ -9320,7 +9160,7 @@
       "cargas": 0.0,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:33:36"
+      "actualizado": "2026-12-24T11:31:21"
     },
     {
       "id": "SUB-JV-2026-269790",
@@ -9340,7 +9180,7 @@
       "cargas": 0.0,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:33:42"
+      "actualizado": "2026-12-24T11:31:27"
     },
     {
       "id": "SUB-JA-2026-268466",
@@ -9360,7 +9200,7 @@
       "cargas": 0.0,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:34:56"
+      "actualizado": "2026-12-24T11:32:37"
     },
     {
       "id": "SUB-JA-2026-269547",
@@ -9380,7 +9220,7 @@
       "cargas": null,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:34:59"
+      "actualizado": "2026-12-24T11:32:40"
     },
     {
       "id": "SUB-JA-2026-269962",
@@ -9400,7 +9240,7 @@
       "cargas": null,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:35:05"
+      "actualizado": "2026-12-24T11:32:47"
     },
     {
       "id": "SUB-JA-2026-270099",
@@ -9420,7 +9260,7 @@
       "cargas": 0.0,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:35:11"
+      "actualizado": "2026-12-24T11:32:53"
     },
     {
       "id": "SUB-JA-2026-270160",
@@ -9440,7 +9280,7 @@
       "cargas": 0.0,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:36:01"
+      "actualizado": "2026-12-24T11:33:38"
     },
     {
       "id": "SUB-AT-2026-26R3386001062",
@@ -9460,7 +9300,7 @@
       "cargas": 38611.12,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:36:52"
+      "actualizado": "2026-12-24T11:34:26"
     },
     {
       "id": "SUB-JA-2026-258029",
@@ -9480,7 +9320,7 @@
       "cargas": null,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:37:45"
+      "actualizado": "2026-12-24T11:35:08"
     },
     {
       "id": "SUB-JA-2026-269893",
@@ -9500,7 +9340,7 @@
       "cargas": 0.0,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:38:19"
+      "actualizado": "2026-12-24T11:35:36"
     },
     {
       "id": "SUB-JA-2026-265490",
@@ -9520,7 +9360,7 @@
       "cargas": null,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:38:50"
+      "actualizado": "2026-12-24T11:35:58"
     },
     {
       "id": "SUB-JA-2026-266918",
@@ -9540,7 +9380,7 @@
       "cargas": 0.0,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:38:53"
+      "actualizado": "2026-12-24T11:36:01"
     },
     {
       "id": "SUB-JA-2026-268369",
@@ -9560,7 +9400,7 @@
       "cargas": 0.0,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:38:56"
+      "actualizado": "2026-12-24T11:36:03"
     },
     {
       "id": "SUB-JA-2026-269832",
@@ -9580,7 +9420,7 @@
       "cargas": null,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:39:02"
+      "actualizado": "2026-12-24T11:36:10"
     },
     {
       "id": "SUB-JA-2026-269906",
@@ -9600,7 +9440,7 @@
       "cargas": 4.0,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:39:05"
+      "actualizado": "2026-12-24T11:36:13"
     },
     {
       "id": "SUB-AT-2026-26R0686001005",
@@ -9620,7 +9460,7 @@
       "cargas": 15055.3,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:40:49"
+      "actualizado": "2026-12-24T11:37:59"
     },
     {
       "id": "SUB-JA-2026-270047",
@@ -9640,7 +9480,7 @@
       "cargas": null,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:41:59"
+      "actualizado": "2026-12-24T11:39:06"
     },
     {
       "id": "SUB-JA-2026-270049",
@@ -9660,7 +9500,7 @@
       "cargas": null,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:42:02"
+      "actualizado": "2026-12-24T11:39:09"
     },
     {
       "id": "SUB-JV-2026-269016",
@@ -9680,7 +9520,7 @@
       "cargas": null,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:43:28"
+      "actualizado": "2026-12-24T11:40:29"
     },
     {
       "id": "SUB-JA-2026-270202",
@@ -9700,7 +9540,7 @@
       "cargas": null,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:21:11"
+      "actualizado": "2026-12-24T11:19:47"
     },
     {
       "id": "SUB-JA-2026-269306",
@@ -9720,7 +9560,7 @@
       "cargas": null,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:23:04"
+      "actualizado": "2026-12-24T11:21:34"
     },
     {
       "id": "SUB-JA-2026-269584",
@@ -9740,7 +9580,7 @@
       "cargas": 0.0,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:23:22"
+      "actualizado": "2026-12-24T11:21:48"
     },
     {
       "id": "SUB-JA-2025-248438",
@@ -9760,7 +9600,7 @@
       "cargas": null,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:24:48"
+      "actualizado": "2026-12-24T11:23:08"
     },
     {
       "id": "SUB-JA-2025-254463",
@@ -9780,7 +9620,7 @@
       "cargas": null,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:24:51"
+      "actualizado": "2026-12-24T11:23:11"
     },
     {
       "id": "SUB-JA-2026-266132",
@@ -9800,7 +9640,7 @@
       "cargas": null,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:25:04"
+      "actualizado": "2026-12-24T11:23:23"
     },
     {
       "id": "SUB-JA-2026-267554",
@@ -9820,7 +9660,7 @@
       "cargas": null,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:25:07"
+      "actualizado": "2026-12-24T11:23:26"
     },
     {
       "id": "SUB-JA-2026-268699",
@@ -9840,7 +9680,7 @@
       "cargas": 0.0,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:25:10"
+      "actualizado": "2026-12-24T11:23:29"
     },
     {
       "id": "SUB-JA-2026-269404",
@@ -9860,7 +9700,7 @@
       "cargas": 0.0,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:25:13"
+      "actualizado": "2026-12-24T11:23:32"
     },
     {
       "id": "SUB-JA-2026-269585",
@@ -9880,7 +9720,7 @@
       "cargas": null,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:25:16"
+      "actualizado": "2026-12-24T11:23:35"
     },
     {
       "id": "SUB-JA-2026-269618",
@@ -9900,7 +9740,7 @@
       "cargas": 0.0,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:25:19"
+      "actualizado": "2026-12-24T11:23:38"
     },
     {
       "id": "SUB-JA-2026-269851",
@@ -9920,7 +9760,7 @@
       "cargas": null,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:25:22"
+      "actualizado": "2026-12-24T11:23:41"
     },
     {
       "id": "SUB-JA-2026-269854",
@@ -9940,7 +9780,7 @@
       "cargas": null,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:25:25"
+      "actualizado": "2026-12-24T11:23:44"
     },
     {
       "id": "SUB-JA-2026-269871",
@@ -9960,7 +9800,7 @@
       "cargas": null,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:27:55"
+      "actualizado": "2026-12-24T11:26:04"
     },
     {
       "id": "SUB-JA-2026-268933",
@@ -9980,7 +9820,7 @@
       "cargas": null,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:29:54"
+      "actualizado": "2026-12-24T11:27:57"
     },
     {
       "id": "SUB-JC-2026-269238",
@@ -10000,7 +9840,7 @@
       "cargas": null,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:29:57"
+      "actualizado": "2026-12-24T11:28:00"
     },
     {
       "id": "SUB-JA-2026-269332",
@@ -10020,7 +9860,7 @@
       "cargas": null,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:30:18"
+      "actualizado": "2026-12-24T11:28:19"
     },
     {
       "id": "SUB-JA-2026-269161",
@@ -10040,7 +9880,7 @@
       "cargas": null,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:30:58"
+      "actualizado": "2026-12-24T11:28:59"
     },
     {
       "id": "SUB-JV-2026-269360",
@@ -10060,7 +9900,7 @@
       "cargas": 0.0,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:33:39"
+      "actualizado": "2026-12-24T11:31:24"
     },
     {
       "id": "SUB-JA-2026-269558",
@@ -10080,7 +9920,7 @@
       "cargas": null,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:35:02"
+      "actualizado": "2026-12-24T11:32:43"
     },
     {
       "id": "SUB-JA-2026-269984",
@@ -10100,7 +9940,7 @@
       "cargas": null,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:35:08"
+      "actualizado": "2026-12-24T11:32:50"
     },
     {
       "id": "SUB-JA-2026-262149",
@@ -10120,7 +9960,7 @@
       "cargas": 0.0,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:35:54"
+      "actualizado": "2026-12-24T11:33:32"
     },
     {
       "id": "SUB-JA-2026-268172",
@@ -10140,7 +9980,7 @@
       "cargas": 0.0,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:35:57"
+      "actualizado": "2026-12-24T11:33:35"
     },
     {
       "id": "SUB-JA-2026-269712",
@@ -10160,7 +10000,7 @@
       "cargas": 0.0,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:36:34"
+      "actualizado": "2026-12-24T11:34:11"
     },
     {
       "id": "SUB-NN-2026-1676079",
@@ -10180,7 +10020,7 @@
       "cargas": 0.0,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:36:55"
+      "actualizado": "2026-12-24T11:34:29"
     },
     {
       "id": "SUB-JA-2026-264633",
@@ -10220,7 +10060,7 @@
       "cargas": null,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:38:28"
+      "actualizado": "2026-12-24T11:35:46"
     },
     {
       "id": "SUB-JA-2024-240509",
@@ -10240,7 +10080,7 @@
       "cargas": null,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:40:06"
+      "actualizado": "2026-12-24T11:37:16"
     },
     {
       "id": "SUB-JA-2025-252201",
@@ -10260,7 +10100,7 @@
       "cargas": null,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:40:09"
+      "actualizado": "2026-12-24T11:37:19"
     },
     {
       "id": "SUB-JA-2025-254076",
@@ -10280,7 +10120,7 @@
       "cargas": null,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:40:12"
+      "actualizado": "2026-12-24T11:37:22"
     },
     {
       "id": "SUB-JA-2026-264723",
@@ -10300,7 +10140,7 @@
       "cargas": null,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:40:15"
+      "actualizado": "2026-12-24T11:37:26"
     },
     {
       "id": "SUB-JA-2026-269679",
@@ -10320,7 +10160,7 @@
       "cargas": null,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:40:18"
+      "actualizado": "2026-12-24T11:37:29"
     },
     {
       "id": "SUB-JA-2026-270127",
@@ -10340,7 +10180,7 @@
       "cargas": null,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:40:21"
+      "actualizado": "2026-12-24T11:37:32"
     },
     {
       "id": "SUB-JA-2025-247946",
@@ -10360,7 +10200,7 @@
       "cargas": null,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:41:38"
+      "actualizado": "2026-12-24T11:38:45"
     },
     {
       "id": "SUB-JA-2025-253138",
@@ -10380,7 +10220,7 @@
       "cargas": null,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:41:41"
+      "actualizado": "2026-12-24T11:38:48"
     },
     {
       "id": "SUB-JA-2026-268144",
@@ -10400,7 +10240,7 @@
       "cargas": null,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:41:44"
+      "actualizado": "2026-12-24T11:38:51"
     },
     {
       "id": "SUB-JA-2026-268187",
@@ -10420,7 +10260,7 @@
       "cargas": 0.0,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:41:47"
+      "actualizado": "2026-12-24T11:38:54"
     },
     {
       "id": "SUB-JA-2026-269194",
@@ -10440,7 +10280,7 @@
       "cargas": null,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:41:50"
+      "actualizado": "2026-12-24T11:38:57"
     },
     {
       "id": "SUB-JA-2026-268730",
@@ -10460,7 +10300,7 @@
       "cargas": null,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:42:58"
+      "actualizado": "2026-12-24T11:40:04"
     },
     {
       "id": "SUB-JA-2026-270045",
@@ -10480,7 +10320,7 @@
       "cargas": null,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:43:01"
+      "actualizado": "2026-12-24T11:40:07"
     },
     {
       "id": "SUB-JV-2026-270273",
@@ -10500,7 +10340,7 @@
       "cargas": 0.0,
       "fecha_inicio": "18-12-2026 18:00:00 CET (ISO: 2026-12-18T18:00:00+01:00)",
       "fecha_fin": "07-01-2027 18:00:00 CET (ISO: 2027-01-07T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:43:13"
+      "actualizado": "2026-12-24T11:40:17"
     },
     {
       "id": "SUB-JA-2026-266807",
@@ -10520,7 +10360,7 @@
       "cargas": null,
       "fecha_inicio": "27-10-2026 18:00:00 CET (ISO: 2026-10-27T18:00:00+01:00)",
       "fecha_fin": "26-12-2026 18:08:11 CET (ISO: 2026-12-26T18:08:11+01:00)",
-      "actualizado": "2026-12-23T11:20:10"
+      "actualizado": "2026-12-24T11:18:47"
     },
     {
       "id": "SUB-JA-2026-267346",
@@ -10580,7 +10420,7 @@
       "cargas": null,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:19:51"
+      "actualizado": "2026-12-24T11:18:40"
     },
     {
       "id": "SUB-JA-2026-268589",
@@ -10600,7 +10440,7 @@
       "cargas": null,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:21:14"
+      "actualizado": "2026-12-24T11:19:50"
     },
     {
       "id": "SUB-JA-2026-269885",
@@ -10620,7 +10460,7 @@
       "cargas": null,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:21:17"
+      "actualizado": "2026-12-24T11:19:53"
     },
     {
       "id": "SUB-JA-2026-269904",
@@ -10640,7 +10480,7 @@
       "cargas": null,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:21:20"
+      "actualizado": "2026-12-24T11:19:56"
     },
     {
       "id": "SUB-JA-2026-269919",
@@ -10660,7 +10500,7 @@
       "cargas": null,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:21:23"
+      "actualizado": "2026-12-24T11:19:59"
     },
     {
       "id": "SUB-JA-2026-270042",
@@ -10680,7 +10520,7 @@
       "cargas": 0.0,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:21:26"
+      "actualizado": "2026-12-24T11:20:02"
     },
     {
       "id": "SUB-JA-2026-270139",
@@ -10700,7 +10540,7 @@
       "cargas": null,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:21:29"
+      "actualizado": "2026-12-24T11:20:05"
     },
     {
       "id": "SUB-JA-2026-270329",
@@ -10720,7 +10560,7 @@
       "cargas": null,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:21:32"
+      "actualizado": "2026-12-24T11:20:09"
     },
     {
       "id": "SUB-JA-2026-267227",
@@ -10740,7 +10580,7 @@
       "cargas": null,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:22:33"
+      "actualizado": "2026-12-24T11:21:07"
     },
     {
       "id": "SUB-JA-2026-269219",
@@ -10760,7 +10600,7 @@
       "cargas": null,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:22:36"
+      "actualizado": "2026-12-24T11:21:10"
     },
     {
       "id": "SUB-JA-2026-269934",
@@ -10780,7 +10620,7 @@
       "cargas": null,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:22:39"
+      "actualizado": "2026-12-24T11:21:13"
     },
     {
       "id": "SUB-JA-2026-270239",
@@ -10800,7 +10640,7 @@
       "cargas": 0.0,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:22:52"
+      "actualizado": "2026-12-24T11:21:22"
     },
     {
       "id": "SUB-AT-2026-26R0686001032",
@@ -10840,7 +10680,7 @@
       "cargas": null,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:23:07"
+      "actualizado": "2026-12-24T11:21:37"
     },
     {
       "id": "SUB-JA-2026-270466",
@@ -10860,7 +10700,7 @@
       "cargas": null,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:23:10"
+      "actualizado": "2026-12-24T11:21:40"
     },
     {
       "id": "SUB-JA-2026-269996",
@@ -10880,7 +10720,7 @@
       "cargas": 0.0,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:23:31"
+      "actualizado": "2026-12-24T11:21:57"
     },
     {
       "id": "SUB-JA-2026-270194",
@@ -10900,7 +10740,7 @@
       "cargas": 0.0,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:23:34"
+      "actualizado": "2026-12-24T11:22:01"
     },
     {
       "id": "SUB-JV-2026-268545",
@@ -10920,7 +10760,7 @@
       "cargas": 5.0,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:23:38"
+      "actualizado": "2026-12-24T11:22:04"
     },
     {
       "id": "SUB-JA-2025-245560",
@@ -10960,7 +10800,7 @@
       "cargas": 0.0,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:25:34"
+      "actualizado": "2026-12-24T11:23:53"
     },
     {
       "id": "SUB-JA-2026-262947",
@@ -10980,7 +10820,7 @@
       "cargas": null,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:25:37"
+      "actualizado": "2026-12-24T11:23:56"
     },
     {
       "id": "SUB-JA-2026-264916",
@@ -11000,7 +10840,7 @@
       "cargas": 0.0,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:25:40"
+      "actualizado": "2026-12-24T11:23:59"
     },
     {
       "id": "SUB-JA-2026-267486",
@@ -11020,7 +10860,7 @@
       "cargas": null,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:25:43"
+      "actualizado": "2026-12-24T11:24:03"
     },
     {
       "id": "SUB-JA-2026-268306",
@@ -11040,7 +10880,7 @@
       "cargas": null,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:25:46"
+      "actualizado": "2026-12-24T11:24:06"
     },
     {
       "id": "SUB-JA-2026-268417",
@@ -11060,7 +10900,7 @@
       "cargas": null,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:25:49"
+      "actualizado": "2026-12-24T11:24:09"
     },
     {
       "id": "SUB-JA-2026-268709",
@@ -11080,7 +10920,7 @@
       "cargas": null,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:25:52"
+      "actualizado": "2026-12-24T11:24:12"
     },
     {
       "id": "SUB-JA-2026-269078",
@@ -11100,7 +10940,7 @@
       "cargas": null,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:25:55"
+      "actualizado": "2026-12-24T11:24:15"
     },
     {
       "id": "SUB-JA-2026-269201",
@@ -11120,7 +10960,7 @@
       "cargas": null,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:25:58"
+      "actualizado": "2026-12-24T11:24:18"
     },
     {
       "id": "SUB-JA-2026-269319",
@@ -11140,7 +10980,7 @@
       "cargas": 0.0,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:26:02"
+      "actualizado": "2026-12-24T11:24:21"
     },
     {
       "id": "SUB-JA-2026-269573",
@@ -11160,7 +11000,7 @@
       "cargas": 0.0,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:26:05"
+      "actualizado": "2026-12-24T11:24:24"
     },
     {
       "id": "SUB-JA-2026-269576",
@@ -11180,7 +11020,7 @@
       "cargas": null,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:26:08"
+      "actualizado": "2026-12-24T11:24:27"
     },
     {
       "id": "SUB-JA-2026-269775",
@@ -11200,7 +11040,7 @@
       "cargas": 0.0,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:26:11"
+      "actualizado": "2026-12-24T11:24:30"
     },
     {
       "id": "SUB-JA-2026-269780",
@@ -11220,7 +11060,7 @@
       "cargas": null,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:26:14"
+      "actualizado": "2026-12-24T11:24:33"
     },
     {
       "id": "SUB-JA-2026-269839",
@@ -11240,7 +11080,7 @@
       "cargas": null,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:26:17"
+      "actualizado": "2026-12-24T11:24:36"
     },
     {
       "id": "SUB-JA-2026-269900",
@@ -11260,7 +11100,7 @@
       "cargas": null,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:26:20"
+      "actualizado": "2026-12-24T11:24:39"
     },
     {
       "id": "SUB-JA-2026-269974",
@@ -11280,7 +11120,7 @@
       "cargas": null,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:26:23"
+      "actualizado": "2026-12-24T11:24:42"
     },
     {
       "id": "SUB-JA-2026-270088",
@@ -11300,7 +11140,7 @@
       "cargas": null,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:26:26"
+      "actualizado": "2026-12-24T11:24:45"
     },
     {
       "id": "SUB-JA-2026-270132",
@@ -11320,7 +11160,7 @@
       "cargas": null,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:26:29"
+      "actualizado": "2026-12-24T11:24:48"
     },
     {
       "id": "SUB-JA-2026-270169",
@@ -11340,7 +11180,7 @@
       "cargas": null,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:26:32"
+      "actualizado": "2026-12-24T11:24:51"
     },
     {
       "id": "SUB-JA-2026-270242",
@@ -11360,7 +11200,7 @@
       "cargas": null,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:26:35"
+      "actualizado": "2026-12-24T11:24:54"
     },
     {
       "id": "SUB-JA-2026-270250",
@@ -11380,7 +11220,7 @@
       "cargas": null,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:26:38"
+      "actualizado": "2026-12-24T11:24:57"
     },
     {
       "id": "SUB-JA-2026-268112",
@@ -11400,7 +11240,7 @@
       "cargas": null,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:27:21"
+      "actualizado": "2026-12-24T11:25:37"
     },
     {
       "id": "SUB-JA-2026-269847",
@@ -11420,7 +11260,7 @@
       "cargas": 3.0,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:27:58"
+      "actualizado": "2026-12-24T11:26:07"
     },
     {
       "id": "SUB-JA-2026-270255",
@@ -11440,7 +11280,7 @@
       "cargas": null,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:28:34"
+      "actualizado": "2026-12-24T11:26:41"
     },
     {
       "id": "SUB-NH-2026-1676080",
@@ -11460,7 +11300,7 @@
       "cargas": 0.0,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:28:37"
+      "actualizado": "2026-12-24T11:26:44"
     },
     {
       "id": "SUB-JA-2026-270331",
@@ -11480,7 +11320,7 @@
       "cargas": null,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:28:56"
+      "actualizado": "2026-12-24T11:27:02"
     },
     {
       "id": "SUB-JA-2026-263952",
@@ -11520,7 +11360,7 @@
       "cargas": null,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:29:17"
+      "actualizado": "2026-12-24T11:27:20"
     },
     {
       "id": "SUB-JA-2026-266983",
@@ -11540,7 +11380,7 @@
       "cargas": null,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:29:35"
+      "actualizado": "2026-12-24T11:27:39"
     },
     {
       "id": "SUB-JA-2026-269320",
@@ -11560,7 +11400,7 @@
       "cargas": null,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:30:21"
+      "actualizado": "2026-12-24T11:28:22"
     },
     {
       "id": "SUB-JA-2026-269938",
@@ -11580,7 +11420,7 @@
       "cargas": null,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:30:24"
+      "actualizado": "2026-12-24T11:28:25"
     },
     {
       "id": "SUB-JA-2026-265394",
@@ -11600,7 +11440,7 @@
       "cargas": 8.0,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:30:43"
+      "actualizado": "2026-12-24T11:28:44"
     },
     {
       "id": "SUB-JA-2026-268908",
@@ -11620,7 +11460,7 @@
       "cargas": null,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:30:46"
+      "actualizado": "2026-12-24T11:28:47"
     },
     {
       "id": "SUB-JA-2026-269459",
@@ -11640,7 +11480,7 @@
       "cargas": 0.0,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:31:27"
+      "actualizado": "2026-12-24T11:29:17"
     },
     {
       "id": "SUB-JA-2026-261431",
@@ -11660,7 +11500,7 @@
       "cargas": null,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:32:04"
+      "actualizado": "2026-12-24T11:29:51"
     },
     {
       "id": "SUB-JA-2026-269599",
@@ -11680,7 +11520,7 @@
       "cargas": null,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:32:07"
+      "actualizado": "2026-12-24T11:29:54"
     },
     {
       "id": "SUB-JA-2026-269953",
@@ -11700,7 +11540,7 @@
       "cargas": null,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:32:23"
+      "actualizado": "2026-12-24T11:30:09"
     },
     {
       "id": "SUB-JA-2026-268964",
@@ -11720,7 +11560,7 @@
       "cargas": 0.0,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:33:45"
+      "actualizado": "2026-12-24T11:31:31"
     },
     {
       "id": "SUB-JA-2026-269810",
@@ -11740,7 +11580,7 @@
       "cargas": null,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:33:48"
+      "actualizado": "2026-12-24T11:31:34"
     },
     {
       "id": "SUB-JA-2026-270280",
@@ -11760,7 +11600,7 @@
       "cargas": 0.0,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:33:51"
+      "actualizado": "2026-12-24T11:31:37"
     },
     {
       "id": "SUB-JV-2026-253582",
@@ -11800,7 +11640,7 @@
       "cargas": 0.0,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:35:14"
+      "actualizado": "2026-12-24T11:32:56"
     },
     {
       "id": "SUB-NH-2026-1666082",
@@ -11820,7 +11660,7 @@
       "cargas": 0.0,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:35:18"
+      "actualizado": "2026-12-24T11:32:59"
     },
     {
       "id": "SUB-JA-2026-261147",
@@ -11840,7 +11680,7 @@
       "cargas": 0.0,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:36:04"
+      "actualizado": "2026-12-24T11:33:41"
     },
     {
       "id": "SUB-JA-2026-268796",
@@ -11860,7 +11700,7 @@
       "cargas": 0.0,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:36:08"
+      "actualizado": "2026-12-24T11:33:45"
     },
     {
       "id": "SUB-JA-2026-268950",
@@ -11880,7 +11720,7 @@
       "cargas": 0.0,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:36:11"
+      "actualizado": "2026-12-24T11:33:49"
     },
     {
       "id": "SUB-JA-2026-269670",
@@ -11900,7 +11740,7 @@
       "cargas": 0.0,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:36:40"
+      "actualizado": "2026-12-24T11:34:17"
     },
     {
       "id": "SUB-JA-2026-269907",
@@ -11920,7 +11760,7 @@
       "cargas": 0.0,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:36:43"
+      "actualizado": "2026-12-24T11:34:20"
     },
     {
       "id": "SUB-JA-2026-270423",
@@ -11940,7 +11780,7 @@
       "cargas": null,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:36:58"
+      "actualizado": "2026-12-24T11:34:32"
     },
     {
       "id": "SUB-JA-2026-269703",
@@ -11960,7 +11800,7 @@
       "cargas": 0.0,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:37:05"
+      "actualizado": "2026-12-24T11:34:38"
     },
     {
       "id": "SUB-JA-2026-259170",
@@ -11980,7 +11820,7 @@
       "cargas": null,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:37:23"
+      "actualizado": "2026-12-24T11:34:50"
     },
     {
       "id": "SUB-JA-2026-269472",
@@ -12000,7 +11840,7 @@
       "cargas": 0.0,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:37:26"
+      "actualizado": "2026-12-24T11:34:53"
     },
     {
       "id": "SUB-JA-2026-260542",
@@ -12020,7 +11860,7 @@
       "cargas": 0.0,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:37:48"
+      "actualizado": "2026-12-24T11:35:11"
     },
     {
       "id": "SUB-JA-2026-269357",
@@ -12040,7 +11880,7 @@
       "cargas": 0.0,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:37:57"
+      "actualizado": "2026-12-24T11:35:18"
     },
     {
       "id": "SUB-JA-2026-269309",
@@ -12060,7 +11900,7 @@
       "cargas": null,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:38:10"
+      "actualizado": "2026-12-24T11:35:27"
     },
     {
       "id": "SUB-JA-2026-270110",
@@ -12080,7 +11920,7 @@
       "cargas": null,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:38:13"
+      "actualizado": "2026-12-24T11:35:30"
     },
     {
       "id": "SUB-JA-2026-269655",
@@ -12100,7 +11940,7 @@
       "cargas": null,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:38:31"
+      "actualizado": "2026-12-24T11:35:49"
     },
     {
       "id": "SUB-JA-2026-270134",
@@ -12120,7 +11960,7 @@
       "cargas": null,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:38:34"
+      "actualizado": "2026-12-24T11:35:52"
     },
     {
       "id": "SUB-JA-2026-266913",
@@ -12140,7 +11980,7 @@
       "cargas": 0.0,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:39:08"
+      "actualizado": "2026-12-24T11:36:16"
     },
     {
       "id": "SUB-JA-2026-268456",
@@ -12160,7 +12000,7 @@
       "cargas": 0.0,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:39:11"
+      "actualizado": "2026-12-24T11:36:19"
     },
     {
       "id": "SUB-JA-2026-269223",
@@ -12180,7 +12020,7 @@
       "cargas": 0.0,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:39:14"
+      "actualizado": "2026-12-24T11:36:22"
     },
     {
       "id": "SUB-JA-2026-270171",
@@ -12200,7 +12040,7 @@
       "cargas": null,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:39:17"
+      "actualizado": "2026-12-24T11:36:25"
     },
     {
       "id": "SUB-JA-2026-270293",
@@ -12220,7 +12060,7 @@
       "cargas": null,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:39:20"
+      "actualizado": "2026-12-24T11:36:28"
     },
     {
       "id": "SUB-AT-2026-26R0886001461",
@@ -12240,7 +12080,7 @@
       "cargas": 15207.06,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:40:24"
+      "actualizado": "2026-12-24T11:37:35"
     },
     {
       "id": "SUB-JA-2025-254497",
@@ -12260,7 +12100,7 @@
       "cargas": null,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:40:28"
+      "actualizado": "2026-12-24T11:37:38"
     },
     {
       "id": "SUB-JA-2026-265638",
@@ -12280,7 +12120,7 @@
       "cargas": null,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:40:31"
+      "actualizado": "2026-12-24T11:37:41"
     },
     {
       "id": "SUB-RC-2026-4300100126021",
@@ -12300,7 +12140,7 @@
       "cargas": 1929.18,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:40:34"
+      "actualizado": "2026-12-24T11:37:44"
     },
     {
       "id": "SUB-RC-2026-4300100126023",
@@ -12320,7 +12160,7 @@
       "cargas": 11.0,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:40:37"
+      "actualizado": "2026-12-24T11:37:47"
     },
     {
       "id": "SUB-JA-2026-268752",
@@ -12340,7 +12180,7 @@
       "cargas": null,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:42:06"
+      "actualizado": "2026-12-24T11:39:12"
     },
     {
       "id": "SUB-JA-2026-269589",
@@ -12360,7 +12200,7 @@
       "cargas": null,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:42:09"
+      "actualizado": "2026-12-24T11:39:15"
     },
     {
       "id": "SUB-JA-2026-270327",
@@ -12380,7 +12220,7 @@
       "cargas": 0.0,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:42:12"
+      "actualizado": "2026-12-24T11:39:18"
     },
     {
       "id": "SUB-JA-2026-270415",
@@ -12400,7 +12240,7 @@
       "cargas": null,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:42:15"
+      "actualizado": "2026-12-24T11:39:21"
     },
     {
       "id": "SUB-JA-2026-268692",
@@ -12420,7 +12260,7 @@
       "cargas": 0.0,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:42:45"
+      "actualizado": "2026-12-24T11:39:52"
     },
     {
       "id": "SUB-JA-2026-269783",
@@ -12440,7 +12280,7 @@
       "cargas": null,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:42:48"
+      "actualizado": "2026-12-24T11:39:55"
     },
     {
       "id": "SUB-JA-2026-267396",
@@ -12460,7 +12300,7 @@
       "cargas": null,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:43:32"
+      "actualizado": "2026-12-24T11:40:32"
     },
     {
       "id": "SUB-JA-2026-269004",
@@ -12480,7 +12320,7 @@
       "cargas": 0.0,
       "fecha_inicio": "22-12-2026 18:00:00 CET (ISO: 2026-12-22T18:00:00+01:00)",
       "fecha_fin": "11-01-2027 18:00:00 CET (ISO: 2027-01-11T18:00:00+01:00)",
-      "actualizado": "2026-12-23T11:43:35"
+      "actualizado": "2026-12-24T11:40:35"
     },
     {
       "id": "SUB-JA-2026-269352",
@@ -12500,7 +12340,7 @@
       "cargas": null,
       "fecha_inicio": "",
       "fecha_fin": "",
-      "actualizado": "2026-12-23T11:19:54"
+      "actualizado": "2026-12-24T11:18:43"
     },
     {
       "id": "SUB-JA-2026-267038",
@@ -12520,7 +12360,7 @@
       "cargas": 29.0,
       "fecha_inicio": "",
       "fecha_fin": "",
-      "actualizado": "2026-12-23T11:21:35"
+      "actualizado": "2026-12-24T11:20:12"
     },
     {
       "id": "SUB-JA-2026-269866",
@@ -12540,7 +12380,7 @@
       "cargas": null,
       "fecha_inicio": "",
       "fecha_fin": "",
-      "actualizado": "2026-12-23T11:21:38"
+      "actualizado": "2026-12-24T11:20:15"
     },
     {
       "id": "SUB-JA-2023-219890",
@@ -12560,7 +12400,7 @@
       "cargas": null,
       "fecha_inicio": "",
       "fecha_fin": "",
-      "actualizado": "2026-12-23T11:22:42"
+      "actualizado": "2026-12-24T11:21:16"
     },
     {
       "id": "SUB-JA-2026-269657",
@@ -12580,7 +12420,7 @@
       "cargas": null,
       "fecha_inicio": "",
       "fecha_fin": "",
-      "actualizado": "2026-12-23T11:22:55"
+      "actualizado": "2026-12-24T11:21:25"
     },
     {
       "id": "SUB-JA-2026-268273",
@@ -12600,7 +12440,7 @@
       "cargas": null,
       "fecha_inicio": "",
       "fecha_fin": "",
-      "actualizado": "2026-12-23T11:23:13"
+      "actualizado": "2026-12-24T11:21:43"
     },
     {
       "id": "SUB-JA-2026-270126",
@@ -12620,7 +12460,7 @@
       "cargas": 0.0,
       "fecha_inicio": "",
       "fecha_fin": "",
-      "actualizado": "2026-12-23T11:23:47"
+      "actualizado": "2026-12-24T11:22:13"
     },
     {
       "id": "SUB-JA-2025-242376",
@@ -12640,7 +12480,7 @@
       "cargas": null,
       "fecha_inicio": "",
       "fecha_fin": "",
-      "actualizado": "2026-12-23T11:26:42"
+      "actualizado": "2026-12-24T11:25:00"
     },
     {
       "id": "SUB-JA-2026-141573",
@@ -12660,7 +12500,7 @@
       "cargas": null,
       "fecha_inicio": "",
       "fecha_fin": "",
-      "actualizado": "2026-12-23T11:26:44"
+      "actualizado": "2026-12-24T11:25:03"
     },
     {
       "id": "SUB-JA-2026-267587",
@@ -12680,7 +12520,7 @@
       "cargas": 0.0,
       "fecha_inicio": "",
       "fecha_fin": "",
-      "actualizado": "2026-12-23T11:26:48"
+      "actualizado": "2026-12-24T11:25:06"
     },
     {
       "id": "SUB-JA-2026-268761",
@@ -12700,7 +12540,7 @@
       "cargas": null,
       "fecha_inicio": "",
       "fecha_fin": "",
-      "actualizado": "2026-12-23T11:26:54"
+      "actualizado": "2026-12-24T11:25:12"
     },
     {
       "id": "SUB-JA-2026-268877",
@@ -12720,7 +12560,7 @@
       "cargas": 0.0,
       "fecha_inicio": "",
       "fecha_fin": "",
-      "actualizado": "2026-12-23T11:26:57"
+      "actualizado": "2026-12-24T11:25:15"
     },
     {
       "id": "SUB-JA-2026-269387",
@@ -12740,7 +12580,7 @@
       "cargas": 0.0,
       "fecha_inicio": "",
       "fecha_fin": "",
-      "actualizado": "2026-12-23T11:27:00"
+      "actualizado": "2026-12-24T11:25:18"
     },
     {
       "id": "SUB-JA-2026-269630",
@@ -12760,7 +12600,7 @@
       "cargas": null,
       "fecha_inicio": "",
       "fecha_fin": "",
-      "actualizado": "2026-12-23T11:27:03"
+      "actualizado": "2026-12-24T11:25:22"
     },
     {
       "id": "SUB-JA-2026-269859",
@@ -12780,7 +12620,7 @@
       "cargas": null,
       "fecha_inicio": "",
       "fecha_fin": "",
-      "actualizado": "2026-12-23T11:27:06"
+      "actualizado": "2026-12-24T11:25:25"
     },
     {
       "id": "SUB-JA-2026-270041",
@@ -12800,7 +12640,7 @@
       "cargas": null,
       "fecha_inicio": "",
       "fecha_fin": "",
-      "actualizado": "2026-12-23T11:27:09"
+      "actualizado": "2026-12-24T11:25:28"
     },
     {
       "id": "SUB-JA-2026-263155",
@@ -12820,7 +12660,7 @@
       "cargas": null,
       "fecha_inicio": "",
       "fecha_fin": "",
-      "actualizado": "2026-12-23T11:28:01"
+      "actualizado": "2026-12-24T11:26:10"
     },
     {
       "id": "SUB-JA-2026-269417",
@@ -12840,7 +12680,7 @@
       "cargas": 925.0,
       "fecha_inicio": "",
       "fecha_fin": "",
-      "actualizado": "2026-12-23T11:28:04"
+      "actualizado": "2026-12-24T11:26:13"
     },
     {
       "id": "SUB-JA-2025-254808",
@@ -12860,7 +12700,7 @@
       "cargas": null,
       "fecha_inicio": "",
       "fecha_fin": "",
-      "actualizado": "2026-12-23T11:28:41"
+      "actualizado": "2026-12-24T11:26:47"
     },
     {
       "id": "SUB-JA-2026-269416",
@@ -12880,7 +12720,7 @@
       "cargas": 0.0,
       "fecha_inicio": "",
       "fecha_fin": "",
-      "actualizado": "2026-12-23T11:28:44"
+      "actualizado": "2026-12-24T11:26:50"
     },
     {
       "id": "SUB-JA-2026-270249",
@@ -12900,7 +12740,7 @@
       "cargas": 0.0,
       "fecha_inicio": "",
       "fecha_fin": "",
-      "actualizado": "2026-12-23T11:30:03"
+      "actualizado": "2026-12-24T11:28:07"
     },
     {
       "id": "SUB-JA-2026-269809",
@@ -12920,7 +12760,7 @@
       "cargas": null,
       "fecha_inicio": "",
       "fecha_fin": "",
-      "actualizado": "2026-12-23T11:30:27"
+      "actualizado": "2026-12-24T11:28:28"
     },
     {
       "id": "SUB-JA-2026-270241",
@@ -12940,7 +12780,7 @@
       "cargas": 0.0,
       "fecha_inicio": "",
       "fecha_fin": "",
-      "actualizado": "2026-12-23T11:30:52"
+      "actualizado": "2026-12-24T11:28:53"
     },
     {
       "id": "SUB-JA-2026-269800",
@@ -12960,7 +12800,7 @@
       "cargas": 0.0,
       "fecha_inicio": "",
       "fecha_fin": "",
-      "actualizado": "2026-12-23T11:31:33"
+      "actualizado": "2026-12-24T11:29:23"
     },
     {
       "id": "SUB-JA-2026-269205",
@@ -12980,7 +12820,7 @@
       "cargas": null,
       "fecha_inicio": "",
       "fecha_fin": "",
-      "actualizado": "2026-12-23T11:31:42"
+      "actualizado": "2026-12-24T11:29:32"
     },
     {
       "id": "SUB-JA-2026-270413",
@@ -13000,7 +12840,7 @@
       "cargas": null,
       "fecha_inicio": "",
       "fecha_fin": "",
-      "actualizado": "2026-12-23T11:31:48"
+      "actualizado": "2026-12-24T11:29:39"
     },
     {
       "id": "SUB-JA-2026-269100",
@@ -13020,7 +12860,7 @@
       "cargas": 0.0,
       "fecha_inicio": "",
       "fecha_fin": "",
-      "actualizado": "2026-12-23T11:33:57"
+      "actualizado": "2026-12-24T11:31:43"
     },
     {
       "id": "SUB-JA-2026-269383",
@@ -13040,7 +12880,7 @@
       "cargas": null,
       "fecha_inicio": "",
       "fecha_fin": "",
-      "actualizado": "2026-12-23T11:34:00"
+      "actualizado": "2026-12-24T11:31:46"
     },
     {
       "id": "SUB-JA-2026-269647",
@@ -13060,7 +12900,7 @@
       "cargas": null,
       "fecha_inicio": "",
       "fecha_fin": "",
-      "actualizado": "2026-12-23T11:34:04"
+      "actualizado": "2026-12-24T11:31:49"
     },
     {
       "id": "SUB-JA-2026-269932",
@@ -13080,7 +12920,7 @@
       "cargas": null,
       "fecha_inicio": "",
       "fecha_fin": "",
-      "actualizado": "2026-12-23T11:34:07"
+      "actualizado": "2026-12-24T11:31:52"
     },
     {
       "id": "SUB-JA-2026-270206",
@@ -13100,7 +12940,7 @@
       "cargas": null,
       "fecha_inicio": "",
       "fecha_fin": "",
-      "actualizado": "2026-12-23T11:35:21"
+      "actualizado": "2026-12-24T11:33:02"
     },
     {
       "id": "SUB-JA-2026-255357",
@@ -13120,7 +12960,7 @@
       "cargas": 0.0,
       "fecha_inicio": "",
       "fecha_fin": "",
-      "actualizado": "2026-12-23T11:36:15"
+      "actualizado": "2026-12-24T11:33:52"
     },
     {
       "id": "SUB-JA-2026-268947",
@@ -13140,7 +12980,7 @@
       "cargas": 0.0,
       "fecha_inicio": "",
       "fecha_fin": "",
-      "actualizado": "2026-12-23T11:36:18"
+      "actualizado": "2026-12-24T11:33:55"
     },
     {
       "id": "SUB-JA-2026-269372",
@@ -13160,7 +13000,7 @@
       "cargas": 0.0,
       "fecha_inicio": "",
       "fecha_fin": "",
-      "actualizado": "2026-12-23T11:36:24"
+      "actualizado": "2026-12-24T11:34:01"
     },
     {
       "id": "SUB-JA-2026-268041",
@@ -13180,7 +13020,7 @@
       "cargas": 0.0,
       "fecha_inicio": "",
       "fecha_fin": "",
-      "actualizado": "2026-12-23T11:37:02"
+      "actualizado": "2026-12-24T11:34:35"
     },
     {
       "id": "SUB-JA-2026-270102",
@@ -13200,7 +13040,7 @@
       "cargas": 0.0,
       "fecha_inicio": "",
       "fecha_fin": "",
-      "actualizado": "2026-12-23T11:37:08"
+      "actualizado": "2026-12-24T11:34:41"
     },
     {
       "id": "SUB-JA-2026-269092",
@@ -13220,7 +13060,7 @@
       "cargas": 0.0,
       "fecha_inicio": "",
       "fecha_fin": "",
-      "actualizado": "2026-12-23T11:37:32"
+      "actualizado": "2026-12-24T11:34:59"
     },
     {
       "id": "SUB-JA-2026-267186",
@@ -13240,7 +13080,7 @@
       "cargas": 21.0,
       "fecha_inicio": "",
       "fecha_fin": "",
-      "actualizado": "2026-12-23T11:39:27"
+      "actualizado": "2026-12-24T11:36:34"
     },
     {
       "id": "SUB-JA-2026-269795",
@@ -13260,7 +13100,7 @@
       "cargas": null,
       "fecha_inicio": "",
       "fecha_fin": "",
-      "actualizado": "2026-12-23T11:39:32"
+      "actualizado": "2026-12-24T11:36:40"
     },
     {
       "id": "SUB-JA-2026-270118",
@@ -13280,7 +13120,7 @@
       "cargas": null,
       "fecha_inicio": "",
       "fecha_fin": "",
-      "actualizado": "2026-12-23T11:39:35"
+      "actualizado": "2026-12-24T11:36:43"
     },
     {
       "id": "SUB-JA-2026-270237",
@@ -13300,7 +13140,7 @@
       "cargas": 0.0,
       "fecha_inicio": "",
       "fecha_fin": "",
-      "actualizado": "2026-12-23T11:39:39"
+      "actualizado": "2026-12-24T11:36:46"
     },
     {
       "id": "SUB-JA-2026-270397",
@@ -13320,7 +13160,7 @@
       "cargas": 0.0,
       "fecha_inicio": "",
       "fecha_fin": "",
-      "actualizado": "2026-12-23T11:39:42"
+      "actualizado": "2026-12-24T11:36:49"
     },
     {
       "id": "SUB-JA-2026-268774",
@@ -13340,7 +13180,7 @@
       "cargas": null,
       "fecha_inicio": "",
       "fecha_fin": "",
-      "actualizado": "2026-12-23T11:40:43"
+      "actualizado": "2026-12-24T11:37:53"
     },
     {
       "id": "SUB-JA-2026-265497",
@@ -13360,7 +13200,7 @@
       "cargas": null,
       "fecha_inicio": "",
       "fecha_fin": "",
-      "actualizado": "2026-12-23T11:42:21"
+      "actualizado": "2026-12-24T11:39:28"
     },
     {
       "id": "SUB-JA-2026-270096",
@@ -13380,7 +13220,7 @@
       "cargas": null,
       "fecha_inicio": "",
       "fecha_fin": "",
-      "actualizado": "2026-12-23T11:42:33"
+      "actualizado": "2026-12-24T11:39:40"
     },
     {
       "id": "SUB-JA-2026-270313",
@@ -13400,7 +13240,7 @@
       "cargas": null,
       "fecha_inicio": "",
       "fecha_fin": "",
-      "actualizado": "2026-12-23T11:42:36"
+      "actualizado": "2026-12-24T11:39:43"
     },
     {
       "id": "SUB-JA-2026-269396",
@@ -13420,7 +13260,7 @@
       "cargas": null,
       "fecha_inicio": "",
       "fecha_fin": "",
-      "actualizado": "2026-12-23T11:19:36"
+      "actualizado": "2026-12-24T11:18:25"
     },
     {
       "id": "SUB-JA-2026-269013",
@@ -13440,7 +13280,7 @@
       "cargas": 0.0,
       "fecha_inicio": "",
       "fecha_fin": "",
-      "actualizado": "2026-12-23T11:23:41"
+      "actualizado": "2026-12-24T11:22:07"
     },
     {
       "id": "SUB-JA-2026-269763",
@@ -13460,7 +13300,7 @@
       "cargas": 0.0,
       "fecha_inicio": "",
       "fecha_fin": "",
-      "actualizado": "2026-12-23T11:23:44"
+      "actualizado": "2026-12-24T11:22:10"
     },
     {
       "id": "SUB-JA-2026-267903",
@@ -13480,7 +13320,7 @@
       "cargas": 0.0,
       "fecha_inicio": "",
       "fecha_fin": "",
-      "actualizado": "2026-12-23T11:26:51"
+      "actualizado": "2026-12-24T11:25:09"
     },
     {
       "id": "SUB-JA-2026-270189",
@@ -13500,7 +13340,7 @@
       "cargas": null,
       "fecha_inicio": "",
       "fecha_fin": "",
-      "actualizado": "2026-12-23T11:27:12"
+      "actualizado": "2026-12-24T11:25:31"
     },
     {
       "id": "SUB-JA-2026-270448",
@@ -13520,7 +13360,7 @@
       "cargas": 0.0,
       "fecha_inicio": "",
       "fecha_fin": "",
-      "actualizado": "2026-12-23T11:27:15"
+      "actualizado": "2026-12-24T11:25:34"
     },
     {
       "id": "SUB-JA-2026-261166",
@@ -13540,7 +13380,7 @@
       "cargas": null,
       "fecha_inicio": "",
       "fecha_fin": "",
-      "actualizado": "2026-12-23T11:27:24"
+      "actualizado": "2026-12-24T11:25:40"
     },
     {
       "id": "SUB-JA-2026-270299",
@@ -13560,7 +13400,7 @@
       "cargas": null,
       "fecha_inicio": "",
       "fecha_fin": "",
-      "actualizado": "2026-12-23T11:29:20"
+      "actualizado": "2026-12-24T11:27:23"
     },
     {
       "id": "SUB-JA-2026-270304",
@@ -13580,7 +13420,7 @@
       "cargas": null,
       "fecha_inicio": "",
       "fecha_fin": "",
-      "actualizado": "2026-12-23T11:29:32"
+      "actualizado": "2026-12-24T11:27:36"
     },
     {
       "id": "SUB-JA-2026-270172",
@@ -13600,7 +13440,7 @@
       "cargas": null,
       "fecha_inicio": "",
       "fecha_fin": "",
-      "actualizado": "2026-12-23T11:30:30"
+      "actualizado": "2026-12-24T11:28:31"
     },
     {
       "id": "SUB-JA-2026-270188",
@@ -13620,7 +13460,7 @@
       "cargas": 4.0,
       "fecha_inicio": "",
       "fecha_fin": "",
-      "actualizado": "2026-12-23T11:30:49"
+      "actualizado": "2026-12-24T11:28:50"
     },
     {
       "id": "SUB-JA-2026-269294",
@@ -13640,7 +13480,7 @@
       "cargas": 0.0,
       "fecha_inicio": "",
       "fecha_fin": "",
-      "actualizado": "2026-12-23T11:31:30"
+      "actualizado": "2026-12-24T11:29:20"
     },
     {
       "id": "SUB-JA-2026-270064",
@@ -13660,7 +13500,7 @@
       "cargas": 0.0,
       "fecha_inicio": "",
       "fecha_fin": "",
-      "actualizado": "2026-12-23T11:31:45"
+      "actualizado": "2026-12-24T11:29:36"
     },
     {
       "id": "SUB-JA-2026-260957",
@@ -13680,7 +13520,7 @@
       "cargas": null,
       "fecha_inicio": "",
       "fecha_fin": "",
-      "actualizado": "2026-12-23T11:33:54"
+      "actualizado": "2026-12-24T11:31:40"
     },
     {
       "id": "SUB-JA-2026-270455",
@@ -13700,7 +13540,7 @@
       "cargas": null,
       "fecha_inicio": "",
       "fecha_fin": "",
-      "actualizado": "2026-12-23T11:34:10"
+      "actualizado": "2026-12-24T11:31:55"
     },
     {
       "id": "SUB-JA-2026-270428",
@@ -13720,7 +13560,7 @@
       "cargas": null,
       "fecha_inicio": "",
       "fecha_fin": "",
-      "actualizado": "2026-12-23T11:35:24"
+      "actualizado": "2026-12-24T11:33:05"
     },
     {
       "id": "SUB-JA-2026-269370",
@@ -13740,7 +13580,7 @@
       "cargas": 0.0,
       "fecha_inicio": "",
       "fecha_fin": "",
-      "actualizado": "2026-12-23T11:36:21"
+      "actualizado": "2026-12-24T11:33:58"
     },
     {
       "id": "SUB-RC-2026-3100200104357",
@@ -13760,7 +13600,7 @@
       "cargas": 0.0,
       "fecha_inicio": "",
       "fecha_fin": "",
-      "actualizado": "2026-12-23T11:36:37"
+      "actualizado": "2026-12-24T11:34:14"
     },
     {
       "id": "SUB-JA-2026-261050",
@@ -13780,7 +13620,7 @@
       "cargas": 0.0,
       "fecha_inicio": "",
       "fecha_fin": "",
-      "actualizado": "2026-12-23T11:37:29"
+      "actualizado": "2026-12-24T11:34:56"
     },
     {
       "id": "SUB-RC-2026-3800100126020",
@@ -13800,7 +13640,7 @@
       "cargas": 28.0,
       "fecha_inicio": "",
       "fecha_fin": "",
-      "actualizado": "2026-12-23T11:37:35"
+      "actualizado": "2026-12-24T11:35:02"
     },
     {
       "id": "SUB-JA-2026-270124",
@@ -13820,7 +13660,7 @@
       "cargas": 0.0,
       "fecha_inicio": "",
       "fecha_fin": "",
-      "actualizado": "2026-12-23T11:38:22"
+      "actualizado": "2026-12-24T11:35:39"
     },
     {
       "id": "SUB-JA-2026-266378",
@@ -13840,7 +13680,7 @@
       "cargas": null,
       "fecha_inicio": "",
       "fecha_fin": "",
-      "actualizado": "2026-12-23T11:39:23"
+      "actualizado": "2026-12-24T11:36:31"
     },
     {
       "id": "SUB-JA-2026-269453",
@@ -13860,7 +13700,7 @@
       "cargas": null,
       "fecha_inicio": "",
       "fecha_fin": "",
-      "actualizado": "2026-12-23T11:39:30"
+      "actualizado": "2026-12-24T11:36:37"
     },
     {
       "id": "SUB-JA-2024-233935",
@@ -13880,7 +13720,7 @@
       "cargas": null,
       "fecha_inicio": "",
       "fecha_fin": "",
-      "actualizado": "2026-12-23T11:40:40"
+      "actualizado": "2026-12-24T11:37:50"
     },
     {
       "id": "SUB-JA-2026-269619",
@@ -13900,7 +13740,7 @@
       "cargas": null,
       "fecha_inicio": "",
       "fecha_fin": "",
-      "actualizado": "2026-12-23T11:40:46"
+      "actualizado": "2026-12-24T11:37:56"
     },
     {
       "id": "SUB-JA-2021-169910",
@@ -13920,7 +13760,7 @@
       "cargas": null,
       "fecha_inicio": "",
       "fecha_fin": "",
-      "actualizado": "2026-12-23T11:40:52"
+      "actualizado": "2026-12-24T11:38:02"
     },
     {
       "id": "SUB-JA-2026-260995",
@@ -13940,7 +13780,7 @@
       "cargas": null,
       "fecha_inicio": "",
       "fecha_fin": "",
-      "actualizado": "2026-12-23T11:42:18"
+      "actualizado": "2026-12-24T11:39:24"
     },
     {
       "id": "SUB-JA-2026-266782",
@@ -13960,7 +13800,7 @@
       "cargas": null,
       "fecha_inicio": "",
       "fecha_fin": "",
-      "actualizado": "2026-12-23T11:42:24"
+      "actualizado": "2026-12-24T11:39:31"
     },
     {
       "id": "SUB-JA-2026-268088",
@@ -13980,7 +13820,7 @@
       "cargas": 0.0,
       "fecha_inicio": "",
       "fecha_fin": "",
-      "actualizado": "2026-12-23T11:42:27"
+      "actualizado": "2026-12-24T11:39:34"
     },
     {
       "id": "SUB-JA-2026-268329",
@@ -14000,7 +13840,7 @@
       "cargas": null,
       "fecha_inicio": "",
       "fecha_fin": "",
-      "actualizado": "2026-12-23T11:42:30"
+      "actualizado": "2026-12-24T11:39:37"
     },
     {
       "id": "SUB-JA-2026-270385",
@@ -14020,7 +13860,7 @@
       "cargas": null,
       "fecha_inicio": "",
       "fecha_fin": "",
-      "actualizado": "2026-12-23T11:42:39"
+      "actualizado": "2026-12-24T11:39:46"
     },
     {
       "id": "SUB-JA-2026-270444",
@@ -14040,7 +13880,7 @@
       "cargas": null,
       "fecha_inicio": "",
       "fecha_fin": "",
-      "actualizado": "2026-12-23T11:42:42"
+      "actualizado": "2026-12-24T11:39:49"
     },
     {
       "id": "SUB-JA-2026-270394",
@@ -14060,7 +13900,7 @@
       "cargas": null,
       "fecha_inicio": "",
       "fecha_fin": "",
-      "actualizado": "2026-12-23T11:42:52"
+      "actualizado": "2026-12-24T11:39:58"
     },
     {
       "id": "SUB-JA-2026-261187",
@@ -14080,7 +13920,27 @@
       "cargas": null,
       "fecha_inicio": "17-11-2026 18:00:00 CET (ISO: 2026-11-17T18:00:00+01:00)",
       "fecha_fin": "27-12-2026 16:26:16 CET (ISO: 2026-12-27T16:26:16+01:00)",
-      "actualizado": "2026-12-23T11:32:47"
+      "actualizado": "2026-12-24T11:30:22"
+    },
+    {
+      "id": "SUB-JA-2026-267872",
+      "enlace": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-267872",
+      "estado": "celebrandose",
+      "cod_provincia": "43",
+      "localidad": "CAMBRILS",
+      "provincia": "Tarragona",
+      "cp": "43850",
+      "metros": null,
+      "habitaciones": null,
+      "banos": null,
+      "planta": null,
+      "valor_tasacion": 0.0,
+      "precio_salida": 291040.09,
+      "tramos_puja": 5820.8,
+      "cargas": null,
+      "fecha_inicio": "20-11-2026 18:00:00 CET (ISO: 2026-11-20T18:00:00+01:00)",
+      "fecha_fin": "30-12-2026 18:22:34 CET (ISO: 2026-12-30T18:22:34+01:00)",
+      "actualizado": "2026-12-24T11:37:07"
     }
   ]
 }
